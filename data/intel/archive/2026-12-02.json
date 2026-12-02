@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "kind": "briefing",
+  "asOfDate": "2026-12-02",
+  "generatedAt": "2026-12-02T08:36:26+07:00",
+  "timezone": "Asia/Bangkok",
+  "provenance": {
+    "source": "Mango Atlas Grokbot daily intelligence",
+    "note": "Compiled 2026-12-02 BKK from Daily Briefing, NQ Briefing and FX Briefing (~7:00 AM BKK), ForexFactory week calendar JSON (fetched Dec 2 6:01 AM BKK; High/Medium only, today onward; actuals not captured), the Mango Atlas Bloomberg Markets Daily summaries (Tuesday Dec 1 issue; publish times unknown), and Yahoo Finance quote snapshots captured by the NQ and FX briefing jobs. Short/medium-term sentiment were prose-only so left null. FX support/resistance left empty. No invented prices, levels, or enums."
+  },
+  "overview": {
+    "sentiment": "bullish",
+    "confidence": "medium",
+    "volatilityOutlook": "rising",
+    "oneLineTake": "Equities are rebounding on AI strength, but a 10-year near 5% and hike talk make this a rally to sell into with defined risk, not chase.",
+    "themes": [
+      "Risk-on rebound: QQQ closed +1.8% at 670.01 and SPY +0.84% at 739.05 on Dec 1, led by Nvidia's climb across the AI complex.",
+      "Rates are the pressure point: headlines show the US 10-year pushing past 5% (Alpha Vantage's last daily print was 4.93% on Nov 30), with oil gaining alongside.",
+      "Inflation pressure persists: ISM Manufacturing prices paid rose for a 26th month while new orders rose for an 11th.",
+      "Strategist tone is constructive but late-cycle: BlackRock upgrades US stocks for 2027, while JPMorgan's Michele calls it a good-as-it-gets market ahead of a Fed hike.",
+      "Options demand is hot: a tech-driven options bet is posting its best run since 2022."
+    ],
+    "risks": [
+      "Fed hike risk with the 10-year above 5% can quickly compress equity multiples.",
+      "Nvidia and AI concentration: Jensen Huang's closed-door congressional questioning adds headline risk to the leader of the rally.",
+      "Geopolitics: Iran drone unveiling, West Bank tensions and Beijing's ceremony for Kim Jong Un."
+    ]
+  },
+  "markets": [
+    {
+      "symbol": "NDX",
+      "label": "NASDAQ-100 cash index",
+      "instrumentType": "cash_index",
+      "price": 27523.77,
+      "changePct": 1.6934,
+      "unit": "points",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-02T05:15:59+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "NQ",
+      "label": "E-mini Nasdaq 100 front-month futures (Yahoo NQ=F)",
+      "instrumentType": "futures",
+      "price": 27477.5,
+      "changePct": 1.3911,
+      "unit": "points",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-02T06:56:28+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "DXY",
+      "label": "ICE US Dollar Index",
+      "instrumentType": "cash_index",
+      "price": 104.729,
+      "changePct": 0.3247,
+      "unit": "points",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-02T06:04:59+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10-year Treasury yield",
+      "instrumentType": "yield",
+      "price": 5.054,
+      "changePct": 2.661,
+      "unit": "percent",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-02T02:59:55+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE Volatility Index",
+      "instrumentType": "volatility_index",
+      "price": 19.26,
+      "changePct": -12.2951,
+      "unit": "points",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-02T04:15:01+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "VXN",
+      "label": "CBOE NASDAQ 100 Volatility Index",
+      "instrumentType": "volatility_index",
+      "price": 33.34,
+      "changePct": null,
+      "unit": "points",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-11-28T04:00:00+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "GC",
+      "label": "Gold front-month futures (Yahoo GC=F)",
+      "instrumentType": "futures",
+      "price": 3621.5,
+      "changePct": -1.2085,
+      "unit": "USD",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-02T06:55:01+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD spot",
+      "instrumentType": "fx",
+      "price": 1.08637,
+      "changePct": -0.1771,
+      "unit": "rate",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-02T07:04:32+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "USDJPY",
+      "label": "USD/JPY spot",
+      "instrumentType": "fx",
+      "price": 160.787,
+      "changePct": 0.7368,
+      "unit": "rate",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-02T07:05:13+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "AUDUSD",
+      "label": "AUD/USD spot",
+      "instrumentType": "fx",
+      "price": 0.66287,
+      "changePct": 0.226,
+      "unit": "rate",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-02T07:03:32+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "USDCHF",
+      "label": "USD/CHF spot",
+      "instrumentType": "fx",
+      "price": 0.84722,
+      "changePct": 0.6881,
+      "unit": "rate",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-02T07:05:13+07:00",
+      "status": "delayed"
+    }
+  ],
+  "nq": {
+    "bias": "mildly_bullish",
+    "conviction": "medium",
+    "regime": "Volatile, relief rally",
+    "summary": "NDX cash closed Tuesday at 27,524 (+1.69%), clearing 27,500 as semis led and VIX fell under 20. The catch is the 10Y back above 5% on Fed hike bets after a strong ISM and JOLTS, so the rally needs yields to stall to extend. Thesis: mildly bullish, 5/10, buy dips above 27,500. Invalidation: NDX below 27,192. NDX levels: resistance 27,571, 27,750, 28,000; support 27,500, 27,192, 27,103.",
+    "primaryCatalyst": "US ADP employment at 8:15 PM BKK.",
+    "primaryRisk": "Elevated: 10Y, ADP and chip export headlines.",
+    "overnight": "NQ futures 27,477.5 (+1.39%), session range 27,448 to 27,536; Nikkei futures +1.4% early; Korea CPI 2.7% y/y below estimate; Warren Buffett died at 96, per Berkshire.",
+    "macro": "ISM Manufacturing 55.4 beat 55.0, prices paid 70.2, JOLTS 7.739M above estimate; hike bets lift the 10Y to 5.05% and DXY +0.3%, a headwind for long duration tech.",
+    "volatility": "VIX 19.26 (-12.3%), lowest of the rebound. VXN and dealer gamma unavailable.",
+    "sentimentShortTerm": null,
+    "sentimentMediumTerm": null,
+    "megaCaps": [
+      {
+        "symbol": "AVGO",
+        "changePct": 5.4147,
+        "context": "Tuesday Dec 1 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-02T04:00:01+07:00"
+      },
+      {
+        "symbol": "NVDA",
+        "changePct": 2.7008,
+        "context": "Huang told lawmakers Nvidia broke no laws. Tuesday Dec 1 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-02T04:00:00+07:00"
+      },
+      {
+        "symbol": "TSLA",
+        "changePct": 2.5935,
+        "context": "Tuesday Dec 1 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-02T04:00:00+07:00"
+      },
+      {
+        "symbol": "META",
+        "changePct": 2.289,
+        "context": "Tuesday Dec 1 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-02T04:00:01+07:00"
+      },
+      {
+        "symbol": "MSFT",
+        "changePct": -2.4097,
+        "context": "Lagged the rebound. Tuesday Dec 1 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-02T04:00:00+07:00"
+      },
+      {
+        "symbol": "AAPL",
+        "changePct": -0.7938,
+        "context": "Lagged the rebound. Tuesday Dec 1 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-02T04:00:01+07:00"
+      }
+    ],
+    "semiconductors": [
+      {
+        "symbol": "SMH",
+        "changePct": 3.9869,
+        "context": "Chip ETF. Tuesday Dec 1 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-02T04:00:01+07:00"
+      },
+      {
+        "symbol": "MU",
+        "changePct": 5.9554,
+        "context": "Tuesday Dec 1 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-02T04:00:01+07:00"
+      },
+      {
+        "symbol": "AVGO",
+        "changePct": 5.4147,
+        "context": "Tuesday Dec 1 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-02T04:00:01+07:00"
+      },
+      {
+        "symbol": "NVDA",
+        "changePct": 2.7008,
+        "context": "Tuesday Dec 1 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-02T04:00:00+07:00"
+      }
+    ],
+    "premarket": []
+  },
+  "fx": {
+    "macroPulse": "The dollar is firmer, with DXY near 104.73 (up 0.32%) as the 10Y yield jumps about 2.7% to roughly 5.05%. Gold is down 1.21% and USDJPY sits near 160.79, with jobs data this week keeping the rebound unproven.",
+    "instruments": [
+      {
+        "symbol": "DXY",
+        "bias": "mildly_bullish",
+        "driver": "DXY is up 0.32% near 104.73 with Treasury yields rising.",
+        "posture": "Watch only until ADP at 8:15 PM.",
+        "support": [],
+        "resistance": [],
+        "comments": "Brief view: mildly bullish, extended."
+      },
+      {
+        "symbol": "XAUUSD",
+        "bias": "mildly_bearish",
+        "driver": "Gold is down 1.21% near 3,621 as yields and the dollar rise.",
+        "posture": "Watch only, chop.",
+        "support": [],
+        "resistance": [],
+        "comments": "Brief view: mildly bearish, volatile."
+      },
+      {
+        "symbol": "EURUSD",
+        "bias": "mildly_bearish",
+        "driver": "EURUSD is down 0.18% near 1.0864 with Lagarde speaking at 3:40 PM.",
+        "posture": "Watch only until Lagarde.",
+        "support": [],
+        "resistance": [],
+        "comments": "Brief view: mildly bearish."
+      },
+      {
+        "symbol": "USDJPY",
+        "bias": "bullish",
+        "driver": "USDJPY is up 0.74% near 160.79, above 160 where intervention risk builds.",
+        "posture": "Watch only, headline risk near 160.",
+        "support": [],
+        "resistance": [],
+        "comments": "Brief view: bullish, event risk."
+      },
+      {
+        "symbol": "AUDUSD",
+        "bias": "neutral",
+        "driver": "AUDUSD is up 0.23% near 0.6629 ahead of Australian GDP at 7:30 AM.",
+        "posture": "Watch only until GDP.",
+        "support": [],
+        "resistance": [],
+        "comments": "Brief view: neutral."
+      },
+      {
+        "symbol": "USDCHF",
+        "bias": "mildly_bullish",
+        "driver": "USDCHF is up 0.69% near 0.8472 ahead of Swiss CPI at 2:30 PM.",
+        "posture": "Watch only, chop.",
+        "support": [],
+        "resistance": [],
+        "comments": "Brief view: mildly bullish."
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "2026-12-02-0730-aud-gdp-q-q",
+      "datetime": "2026-12-02T07:30:00+07:00",
+      "date": "2026-12-02",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "AUD",
+      "country": "Australia",
+      "impact": "high",
+      "title": "GDP q/q",
+      "forecast": "0.5%",
+      "previous": "0.4%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-02-1430-chf-cpi-m-m",
+      "datetime": "2026-12-02T14:30:00+07:00",
+      "date": "2026-12-02",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "CHF",
+      "country": "Switzerland",
+      "impact": "high",
+      "title": "CPI m/m",
+      "forecast": "-0.2%",
+      "previous": "0.2%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-02-1540-eur-ecb-president-lagarde-speaks",
+      "datetime": "2026-12-02T15:40:00+07:00",
+      "date": "2026-12-02",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "medium",
+      "title": "ECB President Lagarde Speaks",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-03-1600-eur-ecb-president-lagarde-speaks",
+      "datetime": "2026-12-03T16:00:00+07:00",
+      "date": "2026-12-03",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "medium",
+      "title": "ECB President Lagarde Speaks",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-03-2200-usd-ism-services-pmi",
+      "datetime": "2026-12-03T22:00:00+07:00",
+      "date": "2026-12-03",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "medium",
+      "title": "ISM Services PMI",
+      "forecast": "54.6",
+      "previous": "54.5",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-04-2030-cad-employment-change",
+      "datetime": "2026-12-04T20:30:00+07:00",
+      "date": "2026-12-04",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "CAD",
+      "country": "Canada",
+      "impact": "high",
+      "title": "Employment Change",
+      "forecast": "19.2K",
+      "previous": "-4.7K",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-04-2030-cad-unemployment-rate",
+      "datetime": "2026-12-04T20:30:00+07:00",
+      "date": "2026-12-04",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "CAD",
+      "country": "Canada",
+      "impact": "high",
+      "title": "Unemployment Rate",
+      "forecast": "6.7%",
+      "previous": "6.7%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-04-2030-usd-average-hourly-earnings-m-m",
+      "datetime": "2026-12-04T20:30:00+07:00",
+      "date": "2026-12-04",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "high",
+      "title": "Average Hourly Earnings m/m",
+      "forecast": "0.3%",
+      "previous": "0.4%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-04-2030-usd-non-farm-employment-change",
+      "datetime": "2026-12-04T20:30:00+07:00",
+      "date": "2026-12-04",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "high",
+      "title": "Non-Farm Employment Change",
+      "forecast": "92K",
+      "previous": "165K",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-04-2030-usd-unemployment-rate",
+      "datetime": "2026-12-04T20:30:00+07:00",
+      "date": "2026-12-04",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "high",
+      "title": "Unemployment Rate",
+      "forecast": "4.1%",
+      "previous": "4.1%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-04-2200-usd-prelim-uom-consumer-sentiment",
+      "datetime": "2026-12-04T22:00:00+07:00",
+      "date": "2026-12-04",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "medium",
+      "title": "Prelim UoM Consumer Sentiment",
+      "forecast": "53.4",
+      "previous": "51.0",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-04-2200-usd-prelim-uom-inflation-expectations",
+      "datetime": "2026-12-04T22:00:00+07:00",
+      "date": "2026-12-04",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "medium",
+      "title": "Prelim UoM Inflation Expectations",
+      "forecast": null,
+      "previous": "4.3%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    }
+  ],
+  "intelligence": [
+    {
+      "id": "bbg-insiders-are-loading-up-on-their-companies-shares",
+      "source": "Bloomberg",
+      "headline": "Insiders Are Loading Up on Their Companies' Shares",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/insiders-are-loading-up-on-their-companies-shares",
+      "summary": "The buy-to-sell ratio last week was the highest since May 2025 after AI spending worries sent the S&P 500 into a correction.",
+      "publishedAt": null,
+      "tags": [
+        "Insiders"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-stock-market-today-dow-s-p-live-updates",
+      "source": "Bloomberg",
+      "headline": "A Rebound in Tech Stocks Is Proceeding at a Slower Pace",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+      "summary": "Higher oil prices and bond yields are tempering appetite for risk after two days of gains.",
+      "publishedAt": null,
+      "tags": [
+        "Stocks"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-anthropic-says-cryptography-findings-don-t-threaten-systems",
+      "source": "Bloomberg",
+      "headline": "Anthropic Said Claude Found Flaws in Some Advanced Encryption Standards",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/anthropic-says-cryptography-findings-don-t-threaten-systems",
+      "summary": "The company said the flaws do not pose an imminent threat.",
+      "publishedAt": null,
+      "tags": [
+        "AI"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-dangote-refinery-raises-2-04-billion-in-africa-s-biggest-ipo",
+      "source": "Bloomberg",
+      "headline": "Trading Kicks Off Today in Nigeria for Dangote Petroleum",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/dangote-refinery-raises-2-04-billion-in-africa-s-biggest-ipo",
+      "summary": "The refinery raised $2.04 billion in Africa's biggest-ever IPO.",
+      "publishedAt": null,
+      "tags": [
+        "IPO"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-us-gasoline-drops-below-3-50-gallon-as-pump-price-relief-builds",
+      "source": "Bloomberg",
+      "headline": "US Gasoline Prices Dipped Under $3.50 a Gallon",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-gasoline-drops-below-3-50-gallon-as-pump-price-relief-builds",
+      "summary": "The drop is the first since March as domestic stockpiles expanded, though prices could resume gains in the new year as refiners conduct maintenance.",
+      "publishedAt": null,
+      "tags": [
+        "Gasoline"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
+      "source": "Bloomberg",
+      "headline": "Four Years of AI",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/memory-selloff-gives-investors-a-shot-at-market-s-high-flyers",
+      "summary": "US stocks have surged to $79.7 trillion from $42.4 trillion since ChatGPT launched, but Sandisk is down 69% from its peak and Western Digital has been cut in half.",
+      "publishedAt": null,
+      "tags": [
+        "AI"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
+      "source": "Bloomberg",
+      "headline": "Bitcoin's Market Value Fell $350 Billion in November",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout",
+      "summary": "It was the biggest monthly drop since June 2022, when a wave of company failures roiled the crypto world.",
+      "publishedAt": null,
+      "tags": [
+        "Bitcoin"
+      ],
+      "symbols": []
+    }
+  ]
+}
