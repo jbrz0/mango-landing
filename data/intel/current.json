@@ -1,29 +1,30 @@
 {
   "schemaVersion": 1,
   "kind": "briefing",
-  "asOfDate": "2026-12-03",
-  "generatedAt": "2026-12-03T08:39:34+07:00",
+  "asOfDate": "2026-12-04",
+  "generatedAt": "2026-12-04T08:40:01+07:00",
   "timezone": "Asia/Bangkok",
   "provenance": {
     "source": "Mango Atlas Grokbot daily intelligence",
-    "note": "Compiled 2026-12-03 BKK from Daily Briefing, NQ Briefing and FX Briefing (~7:00 to 7:10 AM BKK), ForexFactory week calendar JSON (fetched Dec 3 6:03 AM BKK; High/Medium only, today onward; actuals not captured), the Mango Atlas Bloomberg Markets Daily summaries (Wednesday Dec 2 issue; publish times unknown), and Yahoo Finance quote snapshots captured by the NQ and FX briefing jobs. Short/medium-term sentiment were prose-only so left null. FX support/resistance left empty; premarket moves are approximate from the brief so changePct is null. No invented prices, levels, or enums."
+    "note": "Compiled 2026-12-04 BKK from Daily Briefing, NQ Briefing and FX Briefing (~7:00 to 7:10 AM BKK), ForexFactory week calendar JSON (fetched Dec 4 6:06 AM BKK; High/Medium only, today onward; actuals not captured), the Mango Atlas Bloomberg Markets Daily summaries (Thursday Dec 3 issue; publish times unknown), and Yahoo Finance quote snapshots captured by the NQ and FX briefing jobs. Short/medium-term sentiment were prose-only so left null. FX support/resistance left empty; premarket moves are approximate from the brief so changePct is null. No invented prices, levels, or enums."
   },
   "overview": {
     "sentiment": "neutral",
     "confidence": "medium",
-    "volatilityOutlook": "stable",
-    "oneLineTake": "Indexes are holding up, but weak tech, softer jobs data and Nvidia legal headlines argue for staying selective and respecting rate-driven downside.",
+    "volatilityOutlook": "rising",
+    "oneLineTake": "Indices are calm on the surface, but a payrolls print, Nvidia headlines and a crypto-encryption shock make a vol expansion the more likely path today.",
     "themes": [
-      "Tech lagged: QQQ fell 0.56% to 666.26 on Dec 2 while SPY was flat (-0.03% to 738.86), so leadership is narrowing.",
-      "Nvidia headline risk: lawmakers criticized Jensen Huang's testimony, a new subpoena was reported, and the CFO said growth plans remain intact.",
-      "Labor is softening: ADP showed 76,000 private jobs added in November, slightly below expectations.",
-      "Rates stay restrictive: the 10-year Treasury yield was 5.06% on Dec 1, and the dollar proxy UUP was firm at 29.91 on Dec 1.",
-      "Warren Buffett's death at 96 dominates commentary, but it is a sentiment and legacy story rather than a clear market driver."
+      "Index split under the surface: the Dow snapped a 7-day win streak and the S&P 500 ended roughly flat (SPY +0.04%), while Nasdaq held up (QQQ +0.89% to 672.16) as cybersecurity names rallied.",
+      "Encryption scare hit crypto: bitcoin fell 10-12%, Strategy about 15%, and gold rose 2-3% on a haven bid.",
+      "Nvidia headline risk: Jensen Huang's Senate testimony on chip smuggling to China kept NVDA volatile.",
+      "Labor data runs hot: weekly jobless claims fell to the lowest since 1969 ahead of today's November payrolls; the 10-year yield sits at 5.07% (Dec 2).",
+      "Positioning looks crowded: record buybacks and near-record belief in buying dips are flagged as warning signs."
     ],
     "risks": [
-      "Nvidia regulatory and legal escalation could weigh on AI-heavy Nasdaq names.",
-      "Credit spreads are widening (Goldman's Kaplan calls it healthy), so watch for any spread-driven risk-off move.",
-      "A weak labor print on top of a 5%+ 10-year yield keeps the growth versus rates tension unresolved."
+      "Today's November jobs report: a hot print on top of a 5%+ 10-year could pressure equities and rates.",
+      "Nvidia and AI-chip regulation: further hearings, records preservation orders and China-export fallout.",
+      "Crypto and quantum-encryption contagion into high-beta tech and leveraged holders.",
+      "Geopolitics: Iran threatening regional retaliation if energy sites are hit, and Houthi strikes on Saudi oil and financial targets."
     ]
   },
   "markets": [
@@ -31,33 +32,33 @@
       "symbol": "NDX",
       "label": "NASDAQ-100 cash index",
       "instrumentType": "cash_index",
-      "price": 27367.55,
-      "changePct": -0.5676,
+      "price": 27610.99,
+      "changePct": 0.8895,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-03T05:15:59+07:00",
+      "updatedAt": "2026-12-04T05:15:59+07:00",
       "status": "delayed"
     },
     {
       "symbol": "NQ",
       "label": "E-mini Nasdaq 100 front-month futures (Yahoo NQ=F)",
       "instrumentType": "futures",
-      "price": 27211.25,
-      "changePct": -1.2771,
+      "price": 27628.5,
+      "changePct": 1.9483,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-03T06:56:15+07:00",
+      "updatedAt": "2026-12-04T07:00:15+07:00",
       "status": "delayed"
     },
     {
       "symbol": "DXY",
       "label": "ICE US Dollar Index",
       "instrumentType": "cash_index",
-      "price": 104.842,
-      "changePct": 0.1165,
+      "price": 105.051,
+      "changePct": 0.2013,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-03T06:04:59+07:00",
+      "updatedAt": "2026-12-04T06:04:59+07:00",
       "status": "delayed"
     },
     {
@@ -65,191 +66,190 @@
       "label": "US 10-year Treasury yield",
       "instrumentType": "yield",
       "price": 5.076,
-      "changePct": 0.4353,
+      "changePct": 0,
       "unit": "percent",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-03T02:59:54+07:00",
+      "updatedAt": "2026-12-04T02:59:55+07:00",
       "status": "delayed"
     },
     {
       "symbol": "VIX",
       "label": "CBOE Volatility Index",
       "instrumentType": "volatility_index",
-      "price": 18.38,
-      "changePct": -4.5691,
+      "price": 18.46,
+      "changePct": 0.4353,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-03T04:15:01+07:00",
+      "updatedAt": "2026-12-04T04:15:01+07:00",
       "status": "delayed"
     },
     {
       "symbol": "VXN",
       "label": "CBOE NASDAQ 100 Volatility Index",
       "instrumentType": "volatility_index",
-      "price": 27.26,
+      "price": 26.46,
       "changePct": null,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-02T04:00:00+07:00",
+      "updatedAt": "2026-12-03T04:00:00+07:00",
       "status": "delayed"
     },
     {
       "symbol": "GC",
       "label": "Gold front-month futures (Yahoo GC=F)",
       "instrumentType": "futures",
-      "price": 3669.1,
-      "changePct": 1.1412,
+      "price": 3759.3,
+      "changePct": 2.1688,
       "unit": "USD",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-03T06:52:07+07:00",
+      "updatedAt": "2026-12-04T06:51:20+07:00",
       "status": "delayed"
     },
     {
       "symbol": "EURUSD",
       "label": "EUR/USD spot",
       "instrumentType": "fx",
-      "price": 1.08448,
-      "changePct": -0.1258,
+      "price": 1.08167,
+      "changePct": -0.2531,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-03T07:01:31+07:00",
+      "updatedAt": "2026-12-04T07:00:31+07:00",
       "status": "delayed"
     },
     {
       "symbol": "USDJPY",
       "label": "USD/JPY spot",
       "instrumentType": "fx",
-      "price": 160.66,
-      "changePct": -0.0311,
+      "price": 160.866,
+      "changePct": 0.1793,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-03T07:02:16+07:00",
+      "updatedAt": "2026-12-04T07:01:24+07:00",
       "status": "delayed"
     },
     {
       "symbol": "AUDUSD",
       "label": "AUD/USD spot",
       "instrumentType": "fx",
-      "price": 0.66397,
-      "changePct": 0.253,
+      "price": 0.6623,
+      "changePct": -0.1929,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-03T07:01:31+07:00",
+      "updatedAt": "2026-12-04T06:59:31+07:00",
       "status": "delayed"
     },
     {
       "symbol": "USDCHF",
       "label": "USD/CHF spot",
       "instrumentType": "fx",
-      "price": 0.8485,
-      "changePct": 0.1724,
+      "price": 0.8527,
+      "changePct": 0.5128,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-03T07:02:17+07:00",
+      "updatedAt": "2026-12-04T07:01:23+07:00",
       "status": "delayed"
     }
   ],
   "nq": {
-    "bias": "mildly_bearish",
-    "conviction": "medium",
-    "regime": "Volatile, headline driven",
-    "summary": "NDX cash fell 0.57% to 27,368 Wednesday, failing at 27,511 and losing 27,500 as semis and Nvidia led lower. NQ futures are pressing the session low near 27,200, so the bias tilts lower unless ISM Services and yields give relief. Thesis: mildly bearish, 4/10, sell rallies below 27,500. Invalidation: NDX back above 27,571. NDX levels: resistance 27,500, 27,571, 27,750; support 27,202, 27,103, 27,000.",
-    "primaryCatalyst": "US ISM Services at 10:00 PM BKK.",
-    "primaryRisk": "Elevated: ISM, 10Y and Nvidia headlines.",
-    "overnight": "NQ futures 27,211.25, session range 27,202 to 27,374; lawmakers said Nvidia counsel Teter's testimony conflicted with Huang's; Nikkei futures +0.1%; ASX 200 +1% to 9,159.",
-    "macro": "ADP 76K missed the 80K estimate, yet the 10Y holds above 5%; higher-for-longer rates keep pressure on long duration tech.",
-    "volatility": "VIX 18.38 (-4.6%) eased even as tech sold off. VXN 27.26 (Dec 1 close). Dealer gamma unavailable.",
+    "bias": "neutral",
+    "conviction": "low",
+    "regime": "Event-driven",
+    "summary": "NDX cash rose 0.89% to 27,611 Thursday, reclaiming 27,500 as semis rebounded during Huang's Senate testimony while most mega-caps fell. NQ futures are holding just under the NDX high near 27,700 into payrolls, with the 10Y still above 5%. Thesis: neutral, 5/10, trade the post-NFP move, not before. NDX levels: resistance 27,747, 27,850, 28,000; support 27,500, 27,368, 27,260.",
+    "primaryCatalyst": "US Non-Farm Payrolls at 8:30 PM BKK.",
+    "primaryRisk": "Elevated: NFP, 10Y and Nvidia headlines.",
+    "overnight": "NQ futures 27,628.5, session range 27,592 to 27,714; quiet Asia tape; Bitcoin hit a two-year low on quantum encryption fears.",
+    "macro": "Jobless claims at the lowest since 1969 and a 5.08% 10Y mean a hot payrolls print hits long-duration tech; a soft print gives relief.",
+    "volatility": "VIX 18.46 after a 21.87 intraday spike; VXN 26.46 (Dec 2 close). Dealer gamma unavailable.",
     "sentimentShortTerm": null,
     "sentimentMediumTerm": null,
     "megaCaps": [
       {
-        "symbol": "NVDA",
-        "changePct": -3.1595,
-        "context": "House Intel requested a classified Huang hearing Dec 9. Wednesday Dec 2 regular-session close vs prior close.",
+        "symbol": "META",
+        "changePct": -2.9073,
+        "context": "Thursday Dec 3 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-03T04:00:00+07:00"
-      },
-      {
-        "symbol": "GOOGL",
-        "changePct": -2.7835,
-        "context": "Wednesday Dec 2 regular-session close vs prior close.",
-        "source": "Yahoo Finance",
-        "updatedAt": "2026-12-03T04:00:01+07:00"
-      },
-      {
-        "symbol": "ORCL",
-        "changePct": -1.8676,
-        "context": "Wednesday Dec 2 regular-session close vs prior close.",
-        "source": "Yahoo Finance",
-        "updatedAt": "2026-12-03T04:03:58+07:00"
+        "updatedAt": "2026-12-04T04:00:01+07:00"
       },
       {
         "symbol": "MSFT",
-        "changePct": 0.2272,
-        "context": "Wednesday Dec 2 regular-session close vs prior close.",
+        "changePct": -1.9789,
+        "context": "Thursday Dec 3 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-03T04:00:01+07:00"
+        "updatedAt": "2026-12-04T04:00:01+07:00"
+      },
+      {
+        "symbol": "AMZN",
+        "changePct": -1.4059,
+        "context": "Thursday Dec 3 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-04T04:00:01+07:00"
+      },
+      {
+        "symbol": "AAPL",
+        "changePct": -1.1683,
+        "context": "Thursday Dec 3 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-04T04:00:01+07:00"
+      },
+      {
+        "symbol": "NVDA",
+        "changePct": -0.758,
+        "context": "Huang Senate testimony on chip smuggling. Thursday Dec 3 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-04T04:00:00+07:00"
+      },
+      {
+        "symbol": "AVGO",
+        "changePct": 1.093,
+        "context": "Thursday Dec 3 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-04T04:00:01+07:00"
       }
     ],
     "semiconductors": [
       {
         "symbol": "SMH",
-        "changePct": -2.5068,
-        "context": "Chip ETF. Wednesday Dec 2 regular-session close vs prior close.",
+        "changePct": 3.0192,
+        "context": "Chip ETF. Thursday Dec 3 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-03T04:00:00+07:00"
+        "updatedAt": "2026-12-04T04:00:00+07:00"
       },
       {
         "symbol": "MU",
-        "changePct": -1.6499,
-        "context": "Marvell guide weighed on optics and networking names. Wednesday Dec 2 regular-session close vs prior close.",
+        "changePct": 5.7803,
+        "context": "Marvell rallied about 6%. Thursday Dec 3 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-03T04:00:00+07:00"
+        "updatedAt": "2026-12-04T04:00:01+07:00"
       }
     ],
-    "premarket": [
-      {
-        "symbol": "CRM",
-        "changePct": null,
-        "context": "Down about 10% late on a light Q4 revenue guide; approximate move from the brief.",
-        "source": "Mango Atlas NQ briefing",
-        "updatedAt": null
-      },
-      {
-        "symbol": "SNOW",
-        "changePct": null,
-        "context": "Up about 10% on a beat and raise; approximate move from the brief.",
-        "source": "Mango Atlas NQ briefing",
-        "updatedAt": null
-      }
-    ]
+    "premarket": []
   },
   "fx": {
-    "macroPulse": "The dollar is mildly higher, with DXY near 104.84 (up 0.12%) as the 10Y yield pushes to about 5.08%. Gold is rebounding 1.14% to near 3,669, and USDJPY holds near 160.66 with a thin data day ahead.",
+    "macroPulse": "The dollar is firmer, with DXY near 105.05 (up 0.2%) and the 10Y yield holding near 5.08%. Gold jumped 2.17% to about 3,759 and USDJPY sits near 160.87 ahead of US payrolls tonight.",
     "instruments": [
       {
         "symbol": "DXY",
         "bias": "mildly_bullish",
-        "driver": "DXY is up 0.12% near 104.84 with the 10Y yield above 5%.",
-        "posture": "Watch only until ISM Services at 10:00 PM.",
+        "driver": "DXY is up 0.2% near 105.05 with the 10Y yield above 5%.",
+        "posture": "Watch only until payrolls at 8:30 PM.",
         "support": [],
         "resistance": [],
-        "comments": "Brief view: mildly bullish, extended."
+        "comments": "Brief view: mildly bullish, event risk."
       },
       {
         "symbol": "XAUUSD",
-        "bias": "mildly_bullish",
-        "driver": "Gold is up 1.14% near 3,669 after a wide 3,571 to 3,680 prior session range.",
-        "posture": "Watch only, chop.",
+        "bias": "bullish",
+        "driver": "Gold is up about 2.2% near 3,759 after a wide prior session range of 3,637 to 3,778.",
+        "posture": "Watch only, chasing is risky into payrolls.",
         "support": [],
         "resistance": [],
-        "comments": "Brief view: mildly bullish, volatile."
+        "comments": "Brief view: bullish, extended."
       },
       {
         "symbol": "EURUSD",
         "bias": "mildly_bearish",
-        "driver": "EURUSD is down 0.13% near 1.0845 with Lagarde speaking at 4:00 PM.",
-        "posture": "Watch only until Lagarde.",
+        "driver": "EURUSD is down 0.25% near 1.0817 on the firmer dollar.",
+        "posture": "Watch only until payrolls.",
         "support": [],
         "resistance": [],
         "comments": "Brief view: mildly bearish."
@@ -257,63 +257,33 @@
       {
         "symbol": "USDJPY",
         "bias": "bullish",
-        "driver": "USDJPY is near 160.66, above 160 where intervention risk builds.",
-        "posture": "Watch only, headline risk near 160.",
+        "driver": "USDJPY is near 160.87, above 160 where intervention risk builds after the Bessent and Katayama yen discussion.",
+        "posture": "Watch only, headline risk near 161.",
         "support": [],
         "resistance": [],
         "comments": "Brief view: bullish, event risk."
       },
       {
         "symbol": "AUDUSD",
-        "bias": "mildly_bullish",
-        "driver": "AUDUSD is up 0.25% near 0.6640 with no Australian data today.",
+        "bias": "mildly_bearish",
+        "driver": "AUDUSD is down 0.19% near 0.6623 with no Australian data today.",
         "posture": "Watch only, chop.",
         "support": [],
         "resistance": [],
-        "comments": "Brief view: mildly bullish."
+        "comments": "Brief view: mildly bearish."
       },
       {
         "symbol": "USDCHF",
-        "bias": "mildly_bullish",
-        "driver": "USDCHF is up 0.17% near 0.8485 alongside the firmer dollar.",
+        "bias": "bullish",
+        "driver": "USDCHF is up 0.51% near 0.8527 alongside the stronger dollar.",
         "posture": "Watch only, chop.",
         "support": [],
         "resistance": [],
-        "comments": "Brief view: mildly bullish."
+        "comments": "Brief view: bullish."
       }
     ]
   },
   "events": [
-    {
-      "id": "2026-12-03-1600-eur-ecb-president-lagarde-speaks",
-      "datetime": "2026-12-03T16:00:00+07:00",
-      "date": "2026-12-03",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "EUR",
-      "country": "Euro Area",
-      "impact": "medium",
-      "title": "ECB President Lagarde Speaks",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-03-2200-usd-ism-services-pmi",
-      "datetime": "2026-12-03T22:00:00+07:00",
-      "date": "2026-12-03",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "medium",
-      "title": "ISM Services PMI",
-      "forecast": "54.6",
-      "previous": "54.5",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
     {
       "id": "2026-12-04-2030-cad-employment-change",
       "datetime": "2026-12-04T20:30:00+07:00",
@@ -422,35 +392,11 @@
   ],
   "intelligence": [
     {
-      "id": "bbg-buffett-taught-generations-of-fund-managers-how-to-invest-in-stocks",
+      "id": "bbg-charts-point-to-a-tough-road-for-us-stocks-rebound",
       "source": "Bloomberg",
-      "headline": "Buffett Taught Generations of Fund Managers How to Invest in Stocks",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/buffett-taught-generations-of-fund-managers-how-to-invest-in-stocks",
-      "summary": "An investment of $10,000 in Berkshire Hathaway in May 1965 was worth almost $450 million on the last trading day before his retirement announcement.",
-      "publishedAt": null,
-      "tags": [
-        "Buffett"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
-      "source": "Bloomberg",
-      "headline": "Jensen Huang Admits Nvidia AI Chips Were Diverted to China",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
-      "summary": "The admission reverses years of denials.",
-      "publishedAt": null,
-      "tags": [
-        "Nvidia"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-stock-market-today-dow-s-p-live-updates",
-      "source": "Bloomberg",
-      "headline": "A Dayslong Rebound in AI Stocks Is Faltering",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates",
-      "summary": "The pullback comes after lawmakers criticized Huang's conduct following his congressional testimony.",
+      "headline": "Charts Point to a Tough Road for US Stocks Rebound",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-03/charts-point-to-a-tough-road-for-us-stocks-rebound",
+      "summary": "The rebound has added almost 500 points to the S&P 500 since its Nov. 20 low and pushed the gauge above its 200-day moving average, but technicians call it fragile.",
       "publishedAt": null,
       "tags": [
         "Stocks"
@@ -458,98 +404,110 @@
       "symbols": []
     },
     {
-      "id": "bbg-house-passes-landmark-permitting-overhaul-sending-bill-to-trump",
+      "id": "bbg-bitcoin-falls-toward-56-000-as-crypto-remains-under-pressure",
       "source": "Bloomberg",
-      "headline": "House Passes Landmark Permitting Overhaul, Sending Bill to Trump",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/house-passes-landmark-permitting-overhaul-sending-bill-to-trump",
-      "summary": "The legislation speeds up approvals for energy projects.",
+      "headline": "Bitcoin plunged to a two-year low",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/bitcoin-falls-toward-56-000-as-crypto-remains-under-pressure",
+      "summary": "The slide to $52,899.80, down 11%, came on concern that the cryptography underpinning digital currencies could be vulnerable to attack by AI.",
       "publishedAt": null,
       "tags": [
-        "Energy"
+        "Crypto"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-mets-dodgers-spending-pits-owners-against-players-with-mlb-lockout-pending",
+      "id": "bbg-nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion",
       "source": "Bloomberg",
-      "headline": "Major League Baseball Enters Its First Work Stoppage Since 2021",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/mets-dodgers-spending-pits-owners-against-players-with-mlb-lockout-pending",
-      "summary": "A lockout of players jeopardizes the coming season.",
+      "headline": "Nvidia's Jensen Huang faces a Senate committee today in a public hearing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-s-huang-vows-to-get-to-the-bottom-of-chip-diversion",
+      "summary": "The CEO said he wants to get to the bottom of reports that a customer diverted restricted semiconductors to China.",
       "publishedAt": null,
       "tags": [
-        "Mlb"
+        "Nvidia"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-warren-buffett-and-what-really-set-him-apart",
+      "id": "bbg-salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
       "source": "Bloomberg",
-      "headline": "Warren Buffett and What Really Set Him Apart",
-      "url": "https://www.bloomberg.com/opinion/newsletters/2026-12-02/warren-buffett-and-what-really-set-him-apart",
-      "summary": "John Authers says Buffett's superpower was his control over his own emotions.",
+      "headline": "Salesforce shares are slumping",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/salesforce-gives-outlook-that-misses-estimates-fueling-malaise",
+      "summary": "The software company gave an outlook that failed to convince investors it can revive sales growth in the face of AI competition.",
       "publishedAt": null,
       "tags": [
-        "Buffett"
+        "Salesforce"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-buffett-s-oracle-calls-big-wins-and-rare-flops-built-his-legacy",
+      "id": "bbg-shutdown-talks-pick-up-as-democrats-press-to-limit-iran-war",
       "source": "Bloomberg",
-      "headline": "Buffett's Oracle Calls: Big Wins and Rare Flops Built His Legacy",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/buffett-s-oracle-calls-big-wins-and-rare-flops-built-his-legacy",
-      "summary": "He claimed not to be in the business of making market predictions.",
+      "headline": "Talks aimed at averting a looming US government shutdown",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/shutdown-talks-pick-up-as-democrats-press-to-limit-iran-war",
+      "summary": "The talks intensified as Democrats pressed for restrictions on military action against Iran.",
       "publishedAt": null,
       "tags": [
-        "Buffett"
+        "Shutdown"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-from-dalio-to-gates-titans-of-business-mourn-warren-buffett",
+      "id": "bbg-us-companies-announce-most-november-job-cuts-in-four-years",
       "source": "Bloomberg",
-      "headline": "From Dalio to Gates, Titans of Business Mourn Warren Buffett",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/from-dalio-to-gates-titans-of-business-mourn-warren-buffett",
-      "summary": "He advised titans of industry on takeovers and discussed nuclear proliferation with heads of state.",
+      "headline": "US employers announced the largest number of job cuts",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-companies-announce-most-november-job-cuts-in-four-years",
+      "summary": "It was the most for any November since 2022 and the first year-over-year increase in six months.",
       "publishedAt": null,
       "tags": [
-        "Buffett"
+        "Jobs"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-marvell-gives-sales-forecast-that-fails-to-hit-high-expectations",
+      "id": "bbg--stock-market-today-dow-s-p-live-updates",
       "source": "Bloomberg",
-      "headline": "Marvell Gives Sales Forecast That Fails to Hit High Expectations",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/marvell-gives-sales-forecast-that-fails-to-hit-high-expectations",
-      "summary": "Shares are down 7.9% in premarket trading.",
+      "headline": "Cryptocurrency-linked stocks slump in premarket trading on AI attack risks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/-stock-market-today-dow-s-p-live-updates",
+      "summary": "Robinhood is down 8.5%, Coinbase 13%, Strategy 16%, Circle Internet 12%, SharpLink 10% and Hyperliquid Strategies 8.2%.",
       "publishedAt": null,
       "tags": [
-        "Chips"
+        "Crypto"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
+      "id": "bbg-we-re-closer-to-a-recession-than-i-thought",
       "source": "Bloomberg",
-      "headline": "US 10-Year Yield Rises Past 5% as Risk Assets Recover, Oil Gains",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
-      "summary": "The yield jumped 11 basis points Tuesday after a gauge of labor demand exceeded estimates.",
+      "headline": "Excess liquidity is dropping toward a critical recession threshold",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/we-re-closer-to-a-recession-than-i-thought",
+      "summary": "The measure is real G10 money growth minus economic growth, and another modest drop while the Fed stays in hiking mode would historically signal a recession.",
       "publishedAt": null,
       "tags": [
-        "Yields"
+        "Recession"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-exxon-is-planning-to-push-oil-production-up-10-to-50-year-high",
+      "id": "bbg-finance-insiders-sound-optimistic-note-on-2027-after-rocky-year",
       "source": "Bloomberg",
-      "headline": "Exxon Is Planning to Push Oil Production Up 10% to a 50-Year High",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/exxon-is-planning-to-push-oil-production-up-10-to-50-year-high",
-      "summary": "Planned output of oil and natural gas is 5 million barrels a day next year, eclipsing the production of most OPEC nations.",
+      "headline": "Speakers at Bloomberg Invest Tokyo see scope for AI-driven investment and deals",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/finance-insiders-sound-optimistic-note-on-2027-after-rocky-year",
+      "summary": "Mohammed Alardhi of Investcorp said everything they did not want happened: wars, choke points, oil prices going up, shocks here and there, and the global economy stayed resilient.",
       "publishedAt": null,
       "tags": [
-        "Oil"
+        "Japan"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-turkish-stocks-are-world-s-cheapest-and-almost-no-one-s-bullish",
+      "source": "Bloomberg",
+      "headline": "Turkey is the cheapest emerging stock market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/turkish-stocks-are-world-s-cheapest-and-almost-no-one-s-bullish",
+      "summary": "The Borsa Istanbul 100 Index has a price-earnings ratio of 3.5, but bulls are staying away, deterred by a market manipulation scandal, tight monetary conditions and elevated inflation.",
+      "publishedAt": null,
+      "tags": [
+        "Turkey"
       ],
       "symbols": []
     }
