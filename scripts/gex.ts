@@ -15,10 +15,14 @@ export function parseChain(input: unknown, now = new Date()): Snapshot {
   const quoteAsOf = easternTimestamp(d.last_trade_time);
   if (+new Date(chainAsOf) > +now + 5 * 60_000 || +new Date(quoteAsOf) > +now + 5 * 60_000) throw new Error('Provider timestamp is in the future');
   if (+now - +new Date(chainAsOf) > 5 * 86400_000 || +now - +new Date(quoteAsOf) > 5 * 86400_000) throw new Error('Provider data is older than five days');
-  let rejected = 0;
+  let rejected = 0, skipped = 0;
   const seen = new Set<string>();
   const contracts: Snapshot['contracts'] = [];
   for (const raw of d.options) {
+    // Cboe may include other roots in the QQQ file (e.g. B1QQQ). Skip those; they are not corrupt QQQ rows.
+    const symbol = raw && typeof raw === 'object' && 'option' in raw && typeof (raw as { option: unknown }).option === 'string' ? (raw as { option: string }).option : '';
+    const identity = /^([A-Z0-9]{1,6})\d{6}[CP]\d{8}$/.exec(symbol);
+    if (identity && identity[1] !== 'QQQ') { skipped++; continue; }
     const result = optionSchema.safeParse(raw);
     if (!result.success) { rejected++; continue; }
     const o = result.data, m = /^QQQ(\d{2})(\d{2})(\d{2})([CP])(\d{8})$/.exec(o.option)!;
@@ -29,7 +33,8 @@ export function parseChain(input: unknown, now = new Date()): Snapshot {
     if (o.gamma <= 0 || o.iv <= 0 || !o.open_interest) continue;
     contracts.push({ expiry, side: m[4] as 'C' | 'P', strike: Number(m[5]) / 1000, gamma: o.gamma, iv: o.iv, oi: o.open_interest });
   }
-  if (rejected / d.options.length > .05) throw new Error('Too many invalid provider contracts');
+  const considered = d.options.length - skipped;
+  if (considered === 0 || rejected / considered > .05) throw new Error(`Too many invalid provider contracts (${rejected}/${considered || d.options.length})`);
   return snapshotSchema.parse({ version: 1, symbol: 'QQQ', source: 'Cboe delayed', retrievedAt: now.toISOString(), chainAsOf, quoteAsOf, spot: d.current_price, open: d.open, high: d.high, low: d.low, previousClose: d.prev_day_close, contracts, rejected });
 }
 // Cboe moved the delayed-quotes API from cdn.cboe.com to cdn-api.cboe.com (307) in Nov 2026, and its
