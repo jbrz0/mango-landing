@@ -184,3 +184,21 @@ test('Cboe fetch sends a cboe.com Referer, retries blocks and falls back to the 
   const notFound = (async () => new Response('', { status: 404 })) as typeof fetch;
   await assert.rejects(fetchChain(notFound, { attempts: 3, baseDelayMs: 0 }), /cdn-api\.cboe\.com HTTP 404; cdn\.cboe\.com HTTP 404$/);
 });
+test('non-QQQ roots in the Cboe file are skipped and do not trip the invalid-contract threshold', () => {
+  const now = new Date('2026-10-23T16:00:00Z');
+  const input = provider();
+  const alt = { option: 'B1QQQ261030C00100000', gamma: 0, iv: 0, open_interest: 0 };
+  input.data.options.push(...Array.from({ length: 2 }, () => ({ ...alt })));
+  // 2 of 14 rows are a different root (14% > 5%). Standard QQQ contracts must still publish.
+  const s = parseChain(input, now);
+  assert.equal(s.contracts.length, 12);
+  assert.equal(s.rejected, 0);
+  assert.ok(s.contracts.every(c => c.expiry === '2026-10-30'));
+  const onlyAlt = provider();
+  onlyAlt.data.options = onlyAlt.data.options.map(o => ({ ...o, option: `B1${o.option}` }));
+  assert.throws(() => parseChain(onlyAlt, now), /invalid provider contracts/);
+  const mixed = provider();
+  mixed.data.options[0].open_interest = -1;
+  mixed.data.options.push({ ...alt });
+  assert.throws(() => parseChain(mixed, now), /invalid provider contracts \(1\/12\)/);
+});
