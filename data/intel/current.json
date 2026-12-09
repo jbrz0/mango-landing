@@ -1,30 +1,29 @@
 {
   "schemaVersion": 1,
   "kind": "briefing",
-  "asOfDate": "2026-12-08",
-  "generatedAt": "2026-12-08T08:46:52+07:00",
+  "asOfDate": "2026-12-09",
+  "generatedAt": "2026-12-09T08:43:41+07:00",
   "timezone": "Asia/Bangkok",
   "provenance": {
     "source": "Mango Atlas Grokbot daily intelligence",
-    "note": "Compiled 2026-12-08 BKK from Daily Briefing, NQ Briefing and FX Briefing (~7:05 to 7:13 AM BKK), ForexFactory week calendar JSON (fetched Dec 8 6:09 AM BKK; High/Medium only, today onward; actuals not captured), the Mango Atlas Bloomberg Markets Daily summaries (Monday Dec 7 issue, latest available; publish times unknown; headline-only 'What else we're reading' items skipped), and Yahoo Finance quote snapshots captured by the NQ and FX briefing jobs. NQ futures changePct left null (Yahoo prior close is Friday Dec 4 because the Monday daily bar is empty). VXN changePct left null (quote dated Dec 5 04:00 BKK; NQ brief says VXN unavailable). Short-term sentiment was prose-only so left null; medium-term sentiment 'bearish' taken from the NQ brief. FX support/resistance left empty. No invented prices, levels, or enums."
+    "note": "Compiled 2026-12-09 BKK from Daily Briefing (~7:12 AM BKK), NQ Briefing (~7:19 AM BKK) and FX Briefing (~7:18 AM BKK), ForexFactory week calendar JSON (fetched Dec 9 6:09 AM BKK; High/Medium only, today onward; actuals not captured), the Mango Atlas Bloomberg Markets Daily summaries (Tuesday Dec 8 issue, latest available; publish times unknown; headline-only items without a summary skipped), and Yahoo Finance quote snapshots captured by the NQ and FX briefing jobs. NQ futures changePct left null (Yahoo prevClose 27,656.50 implies -3.82%, inconsistent with the NQ brief's 26,550-26,693 overnight range). VXN changePct left null (quote dated Dec 8 04:00 BKK; prevClose equals price). NQ short-term and medium-term sentiment were prose-only ('cautious') so left null. FX support/resistance left empty. No invented prices, levels, or enums."
   },
   "overview": {
-    "sentiment": "bearish",
+    "sentiment": "neutral",
     "confidence": "medium",
     "volatilityOutlook": "rising",
-    "oneLineTake": "Back-to-back equity declines, led by Nvidia and a 10% Tesla drop, meet a likely Fed hike on December 9, so downside and volatility risk stay skewed higher.",
+    "oneLineTake": "Tuesday's rebound snapped a three-day slide, but a likely Fed hike today and unresolved Nvidia pressure keep the tone cautious and volatility risk skewed higher.",
     "themes": [
-      "Monday extended the selloff. QQQ closed at 644.16, down 1.57%, and SPY closed at 721.14, down 0.95%. Headlines say the Dow fell about 300 points and the Nasdaq lost about 1%, a second straight decline.",
-      "AI leadership broke down again. Nvidia fell after its delayed 10-Q disclosed material internal-control weaknesses, and Anthropic's AI slowdown warning added pressure. CoreWeave and other neocloud names also fell.",
-      "Tesla dropped about 10% after merger talks with SpaceX were called off, adding a megacap hit on top of the Nvidia slide.",
-      "The Fed is widely expected to raise rates on December 9. The 10-year Treasury yield was 5.01% as of December 4, and yields held steady Monday ahead of the decision.",
-      "November payrolls unexpectedly fell 6,000 with a large negative revision, so a hike lands on a softer labor print."
+      "Tuesday ended a three-day slide. QQQ closed at 649.73, up 0.86%, and SPY closed at 724.36, up 0.45%. The Dow closed about 300 points higher as the Fed meeting kicked off.",
+      "The rebound was a cautious tech bounce, not a broad risk-on move. The Nasdaq rebounded as Microsoft surged 4% and AI stocks found their footing, while Nvidia whipsawed and did not lead the recovery.",
+      "The Fed decision is today. Officials are widely seen raising rates, and markets expect a hike despite Trump's claim of \"deflation, no inflation\" and his call for a giant cut. A Fed survey says inflation worries point to another hike by spring.",
+      "Treasury yields edged higher ahead of the meeting. The 10-year Treasury yield was 5.01% as of December 7."
     ],
     "risks": [
-      "A hawkish Fed message on Wednesday, especially if 2027 hikes run past the roughly two investors expect, can hit long-duration tech again.",
-      "More Nvidia filing or leadership fallout, or another AI capex scare, can extend the Nasdaq drawdown. Micron earnings next week are flagged as a test of AI demand.",
-      "Iran blockade escalation: the US disabled a tanker trying to breach the blockade as Hormuz talks stall.",
-      "A US government shutdown this week is in the headlines, and apartment-debt stress claimed its first banking victim."
+      "A hawkish Fed statement or new rate projections can reverse Tuesday's bounce, especially in long-duration tech.",
+      "Nvidia is still the single-stock overhang. The Justice Department charged a Chinese executive tied to Megaspeed with diverting Nvidia chips to China, and the delayed quarterly filing remains in focus.",
+      "Gulf supply risk is back in the headlines after an attack on a Qatari gas tanker in Hormuz, even as the US says it is not eyeing major combat operations against Iran.",
+      "Congress is scrambling to avoid a government shutdown that is looming days away. The October goods and services trade deficit also rose 15%."
     ]
   },
   "markets": [
@@ -32,33 +31,33 @@
       "symbol": "NDX",
       "label": "NASDAQ-100 cash index",
       "instrumentType": "cash_index",
-      "price": 26454.18,
-      "changePct": -1.6405,
+      "price": 26691.38,
+      "changePct": 0.8966,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-08T05:15:59+07:00",
+      "updatedAt": "2026-12-09T05:15:59+07:00",
       "status": "delayed"
     },
     {
       "symbol": "NQ",
       "label": "E-mini Nasdaq 100 front-month futures (Yahoo NQ=F)",
       "instrumentType": "futures",
-      "price": 26454,
+      "price": 26601.25,
       "changePct": null,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-08T06:58:09+07:00",
+      "updatedAt": "2026-12-09T07:05:09+07:00",
       "status": "delayed"
     },
     {
       "symbol": "DXY",
       "label": "ICE US Dollar Index",
       "instrumentType": "cash_index",
-      "price": 104.675,
-      "changePct": -0.1574,
+      "price": 104.753,
+      "changePct": 0.108,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-08T06:04:58+07:00",
+      "updatedAt": "2026-12-09T06:04:58+07:00",
       "status": "delayed"
     },
     {
@@ -66,187 +65,201 @@
       "label": "US 10-year Treasury yield",
       "instrumentType": "yield",
       "price": 5.004,
-      "changePct": -0.3584,
+      "changePct": 0,
       "unit": "percent",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-08T02:59:52+07:00",
+      "updatedAt": "2026-12-09T02:59:55+07:00",
       "status": "delayed"
     },
     {
       "symbol": "VIX",
       "label": "CBOE Volatility Index",
       "instrumentType": "volatility_index",
-      "price": 23.26,
-      "changePct": 7.3373,
+      "price": 21.83,
+      "changePct": -6.1479,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-08T04:15:01+07:00",
+      "updatedAt": "2026-12-09T04:15:01+07:00",
       "status": "delayed"
     },
     {
       "symbol": "VXN",
       "label": "CBOE NASDAQ 100 Volatility Index",
       "instrumentType": "volatility_index",
-      "price": 30.33,
+      "price": 32.44,
       "changePct": null,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-05T04:00:00+07:00",
+      "updatedAt": "2026-12-08T04:00:00+07:00",
       "status": "delayed"
     },
     {
       "symbol": "GC",
       "label": "Gold front-month futures (Yahoo GC=F)",
       "instrumentType": "futures",
-      "price": 3806.5,
-      "changePct": 0.6132,
+      "price": 3776.2,
+      "changePct": 0.1405,
       "unit": "USD",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-08T06:55:15+07:00",
+      "updatedAt": "2026-12-09T07:01:05+07:00",
       "status": "delayed"
     },
     {
       "symbol": "EURUSD",
       "label": "EUR/USD spot",
       "instrumentType": "fx",
-      "price": 1.0879,
-      "changePct": 0.5309,
+      "price": 1.0866,
+      "changePct": -0.05,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-08T07:05:12+07:00",
+      "updatedAt": "2026-12-09T07:10:07+07:00",
       "status": "delayed"
     },
     {
       "symbol": "USDJPY",
       "label": "USD/JPY spot",
       "instrumentType": "fx",
-      "price": 160.217,
-      "changePct": -0.3254,
+      "price": 160.794,
+      "changePct": 0.2882,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-08T07:05:20+07:00",
+      "updatedAt": "2026-12-09T07:11:07+07:00",
       "status": "delayed"
     },
     {
       "symbol": "AUDUSD",
       "label": "AUD/USD spot",
       "instrumentType": "fx",
-      "price": 0.65794,
-      "changePct": -0.1053,
+      "price": 0.65798,
+      "changePct": -0.0028,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-08T07:04:12+07:00",
+      "updatedAt": "2026-12-09T07:10:07+07:00",
       "status": "delayed"
     },
     {
       "symbol": "USDCHF",
       "label": "USD/CHF spot",
       "instrumentType": "fx",
-      "price": 0.85184,
-      "changePct": -0.205,
+      "price": 0.85598,
+      "changePct": 0.4271,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-08T07:05:21+07:00",
+      "updatedAt": "2026-12-09T07:11:08+07:00",
       "status": "delayed"
     }
   ],
   "nq": {
-    "bias": "mildly_bearish",
-    "conviction": "medium",
+    "bias": "neutral",
+    "conviction": "low",
     "regime": "Event-driven",
-    "summary": "NDX cash fell 1.64% to 26,454 Monday, a second straight drop led by Nvidia and a 10% Tesla slide. NQ futures sit near the lows of a tight range into the Fed, with a hike priced and attention on the 2027 path, so bounces stay suspect under Friday's close. Thesis: mildly bearish, 6/10, sell failed bounces under 26,895. NDX levels: resistance 26,636, 26,895, 27,000; support 26,343, 26,200, 26,000.",
+    "summary": "NDX cash rose 0.9% to 26,691 Tuesday, snapping a three-day slide on a 4% Microsoft jump while Nvidia lagged. A hike is priced; the new projections and the Warsh presser decide whether the bounce holds, with CPI right behind. Thesis: neutral, 5/10, fade range edges before the Fed; bounce is narrow, Nvidia unresolved. Invalidation: NDX above 26,895 or below 26,343. NDX levels: resistance 26,786, 26,895, 27,000; support 26,456, 26,343, 26,200.",
     "primaryCatalyst": "FOMC decision Thu 2:00 AM BKK (hike to 4.25% expected).",
-    "primaryRisk": "Elevated: Nvidia headlines, hawkish dots.",
-    "overnight": "NQ futures 26,454, session range 26,420 to 26,577, capped below 26,577 in a light 23-hour tape; Japan Q3 GDP revised to -0.8% annualized; Iran tanker headlines keep oil risk live.",
-    "macro": "10Y pinned at 5.00% ahead of a likely hike on a soft labor print (payrolls -6,000); a hawkish 2027 path hits long-duration tech.",
-    "volatility": "VIX 23.26 (+7.3%); hedge funds reported building longer-dated AI turmoil option bets. VXN and dealer gamma unavailable.",
+    "primaryRisk": "Elevated: dots, Nvidia headlines.",
+    "overnight": "NQ holding a tight 26,550 to 26,693 range; Houthi missiles hit Riyadh; Brent settled $90.75.",
+    "macro": "10Y at 5.00% into the hike; Atlanta Fed GDPNow cut to 1.6% from 3.1%, so a hawkish path hits long-duration tech hardest.",
+    "volatility": "VIX 21.83 (-6.2%); NVDA implied vol near 68%. Dealer gamma: unavailable.",
     "sentimentShortTerm": null,
-    "sentimentMediumTerm": "bearish",
+    "sentimentMediumTerm": null,
     "megaCaps": [
       {
-        "symbol": "TSLA",
-        "changePct": -10.3568,
-        "context": "SpaceX merger off. Monday Dec 7 regular-session close vs prior close.",
+        "symbol": "MSFT",
+        "changePct": 3.9928,
+        "context": "Led the bounce with a 4% jump. Tuesday Dec 8 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-08T04:00:00+07:00"
-      },
-      {
-        "symbol": "NVDA",
-        "changePct": -5.7201,
-        "context": "Control weakness filing. Monday Dec 7 regular-session close vs prior close.",
-        "source": "Yahoo Finance",
-        "updatedAt": "2026-12-08T04:00:00+07:00"
+        "updatedAt": "2026-12-09T04:00:01+07:00"
       },
       {
         "symbol": "ORCL",
-        "changePct": -2.7892,
-        "context": "Monday Dec 7 regular-session close vs prior close.",
+        "changePct": 2.5105,
+        "context": "Tuesday Dec 8 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-08T04:03:14+07:00"
+        "updatedAt": "2026-12-09T04:03:21+07:00"
       },
       {
-        "symbol": "AVGO",
-        "changePct": -2.1943,
-        "context": "Monday Dec 7 regular-session close vs prior close.",
+        "symbol": "AMZN",
+        "changePct": 1.6336,
+        "context": "Tuesday Dec 8 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-08T04:00:01+07:00"
+        "updatedAt": "2026-12-09T04:00:01+07:00"
       },
       {
         "symbol": "META",
-        "changePct": 3.9795,
-        "context": "Monday Dec 7 regular-session close vs prior close.",
+        "changePct": 1.5401,
+        "context": "Tuesday Dec 8 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-08T04:00:00+07:00"
-      },
-      {
-        "symbol": "MSFT",
-        "changePct": 1.9044,
-        "context": "Monday Dec 7 regular-session close vs prior close.",
-        "source": "Yahoo Finance",
-        "updatedAt": "2026-12-08T04:00:01+07:00"
+        "updatedAt": "2026-12-09T04:00:01+07:00"
       },
       {
         "symbol": "AAPL",
-        "changePct": 1.038,
-        "context": "Monday Dec 7 regular-session close vs prior close.",
+        "changePct": 1.3135,
+        "context": "Tuesday Dec 8 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-08T04:00:01+07:00"
+        "updatedAt": "2026-12-09T04:00:01+07:00"
+      },
+      {
+        "symbol": "NVDA",
+        "changePct": -0.7718,
+        "context": "Lagged the bounce. Tuesday Dec 8 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-09T04:00:00+07:00"
+      },
+      {
+        "symbol": "GOOGL",
+        "changePct": -1.1121,
+        "context": "Tuesday Dec 8 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-09T04:00:01+07:00"
+      },
+      {
+        "symbol": "TSLA",
+        "changePct": -0.929,
+        "context": "Tuesday Dec 8 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-09T04:00:00+07:00"
       }
     ],
     "semiconductors": [
       {
         "symbol": "SMH",
-        "changePct": -3.9633,
-        "context": "Chip ETF. AI capex doubts still driving the group. Monday Dec 7 regular-session close vs prior close.",
+        "changePct": -0.0969,
+        "context": "Chip ETF. Tuesday Dec 8 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-08T04:00:00+07:00"
+        "updatedAt": "2026-12-09T04:00:00+07:00"
       },
       {
         "symbol": "MU",
-        "changePct": -6.7338,
-        "context": "AI capex doubts still driving the group. Monday Dec 7 regular-session close vs prior close.",
+        "changePct": -1.9126,
+        "context": "Tuesday Dec 8 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-08T04:00:01+07:00"
+        "updatedAt": "2026-12-09T04:00:01+07:00"
+      },
+      {
+        "symbol": "AVGO",
+        "changePct": 0.5867,
+        "context": "House defense bill reportedly carries chip export curbs incl. an 18-month Blackwell China block. Tuesday Dec 8 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-09T04:00:01+07:00"
       }
     ],
     "premarket": []
   },
   "fx": {
-    "macroPulse": "The dollar is slightly softer, with DXY near 104.68 (down 0.16%) and the 10Y yield near 5.00%, down 0.36%. Gold is up 0.61% near 3,807 after Monday's equity selloff. The RBA decision at 10:30 AM is today's main event, one day before the Fed.",
+    "macroPulse": "The dollar is a touch firmer, with DXY near 104.75 (up 0.11%) and the 10Y yield unchanged near 5.00%. The RBNZ cash rate at 8:00 AM is the first high-impact event, forecast at 3.00% from 2.75%. The Fed decision is at 2:00 AM Thursday BKK, and a 25 bp hike is widely expected.",
     "instruments": [
       {
         "symbol": "DXY",
-        "bias": "mildly_bearish",
-        "driver": "DXY is down 0.16% near 104.68 while the 10Y yield eased to 5.00%, a day before the expected Fed hike.",
-        "posture": "Watch only into the RBA and Wednesday's Fed decision.",
+        "bias": "mildly_bullish",
+        "driver": "DXY is up 0.11% near 104.75 while the 10Y yield is flat near 5.00%, ahead of the RBNZ at 8:00 AM and the Fed at 2:00 AM Thursday BKK.",
+        "posture": "Watch only into the RBNZ and the overnight Fed decision.",
         "support": [],
         "resistance": [],
         "comments": null
       },
       {
         "symbol": "XAUUSD",
-        "bias": "mildly_bullish",
-        "driver": "Gold is up 0.61% near 3,807, inside a 3,799 to 3,821 range, with Monday's equity drop and the Iran tanker strike keeping a haven bid.",
+        "bias": "neutral",
+        "driver": "Gold is up 0.14% near 3,776 ahead of the RBNZ this morning and the overnight Fed decision.",
         "posture": "Watch only, chop.",
         "support": [],
         "resistance": [],
@@ -254,17 +267,17 @@
       },
       {
         "symbol": "EURUSD",
-        "bias": "bullish",
-        "driver": "EURUSD is up 0.53% near 1.0879 as the dollar eases, with no eurozone data on today's calendar.",
-        "posture": "Watch only, the move is dollar led ahead of the Fed.",
+        "bias": "neutral",
+        "driver": "EURUSD is down 0.05% near 1.0866 as the dollar edges higher, with ECB President Lagarde speaking at 4:10 PM.",
+        "posture": "Watch only, chop.",
         "support": [],
         "resistance": [],
         "comments": null
       },
       {
         "symbol": "USDJPY",
-        "bias": "mildly_bearish",
-        "driver": "USDJPY is down 0.33% near 160.22 and is still above 160, where intervention risk builds.",
+        "bias": "mildly_bullish",
+        "driver": "USDJPY is up 0.29% near 160.79 and remains above 160, where intervention risk builds.",
         "posture": "Watch only, headline risk around 160.",
         "support": [],
         "resistance": [],
@@ -273,17 +286,17 @@
       {
         "symbol": "AUDUSD",
         "bias": "neutral",
-        "driver": "AUDUSD is down 0.11% near 0.6579 ahead of the RBA cash rate at 10:30 AM, forecast unchanged at 4.85%.",
-        "posture": "Watch only into the statement and the 11:30 AM press conference.",
+        "driver": "AUDUSD is unchanged near 0.6580 ahead of the RBNZ cash rate at 8:00 AM, forecast at 3.00% from 2.75%.",
+        "posture": "Watch only into the statement and the 9:00 AM press conference.",
         "support": [],
         "resistance": [],
-        "comments": "Brief view: neutral, event risk."
+        "comments": null
       },
       {
         "symbol": "USDCHF",
-        "bias": "mildly_bearish",
-        "driver": "USDCHF is down 0.21% near 0.8518 alongside the softer dollar.",
-        "posture": "Watch only, chop.",
+        "bias": "mildly_bullish",
+        "driver": "USDCHF is up 0.43% near 0.8560, the firmest dollar move on the board this morning.",
+        "posture": "Watch only ahead of the BOC tonight and the overnight Fed decision.",
         "support": [],
         "resistance": [],
         "comments": null
@@ -291,51 +304,6 @@
     ]
   },
   "events": [
-    {
-      "id": "2026-12-08-1030-aud-cash-rate",
-      "datetime": "2026-12-08T10:30:00+07:00",
-      "date": "2026-12-08",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "AUD",
-      "country": "Australia",
-      "impact": "high",
-      "title": "Cash Rate",
-      "forecast": "4.85%",
-      "previous": "4.85%",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-08-1030-aud-rba-rate-statement",
-      "datetime": "2026-12-08T10:30:00+07:00",
-      "date": "2026-12-08",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "AUD",
-      "country": "Australia",
-      "impact": "high",
-      "title": "RBA Rate Statement",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-08-1130-aud-rba-press-conference",
-      "datetime": "2026-12-08T11:30:00+07:00",
-      "date": "2026-12-08",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "AUD",
-      "country": "Australia",
-      "impact": "high",
-      "title": "RBA Press Conference",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
     {
       "id": "2026-12-09-0800-nzd-official-cash-rate",
       "datetime": "2026-12-09T08:00:00+07:00",
@@ -654,35 +622,23 @@
   ],
   "intelligence": [
     {
-      "id": "bbg-wall-street-enters-a-new-sleepless-era",
+      "id": "bbg-cybersecurity-stocks-are-a-rare-haven-in-tech-selloff",
       "source": "Bloomberg",
-      "headline": "Wall Street Enters a New Sleepless Era",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-07/wall-street-enters-a-new-sleepless-era",
-      "summary": "The inaugural 23-hour session went smoothly, with light volumes and Nvidia, Micron and Sandisk slipping at least 2% in early Monday hours.",
+      "headline": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/cybersecurity-stocks-are-a-rare-haven-in-tech-selloff",
+      "summary": "The Global X Cybersecurity ETF is up 82% this year, including an 18% gain last week, as a series of hacks by AI agents raises safety concerns.",
       "publishedAt": null,
       "tags": [
-        "Trading"
+        "Cybersecurity"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+      "id": "bbg-asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
       "source": "Bloomberg",
-      "headline": "Investors are still on edge over AI",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-      "summary": "Nasdaq 100 futures fell 0.2%, with Nvidia dropping 2.3%, and 10-year Treasury yields inched higher to 5.03%.",
-      "publishedAt": null,
-      "tags": [
-        "AI"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-      "source": "Bloomberg",
-      "headline": "Jensen Huang heads back to Washington for more questions on his role in a widening scandal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/nvidia-s-huang-to-confront-more-questions-as-scandal-deepens",
-      "summary": "Nvidia also delayed a financial statement over concerns about material weaknesses in internal controls, with a new deadline of Wednesday.",
+      "headline": "Stocks rose as a rebound in Nvidia",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+      "summary": "The rebound offered a reprieve for the AI trade, while Treasuries declined.",
       "publishedAt": null,
       "tags": [
         "Nvidia"
@@ -690,86 +646,86 @@
       "symbols": []
     },
     {
-      "id": "bbg-bitcoin-s-rebound-remains-fragile-as-traders-assess-ai-risks",
+      "id": "bbg-nvidia-s-teter-left-congress-with-questions-transcript-shows",
       "source": "Bloomberg",
-      "headline": "Bitcoin stabilized over the weekend",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/bitcoin-s-rebound-remains-fragile-as-traders-assess-ai-risks",
-      "summary": "Crypto executives sought to reassure investors about their readiness to counter potential threats from AI and quantum computing.",
+      "headline": "Nvidia's top lawyer told lawmakers Jensen Huang has command over an \"amazing\" range of information",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows",
+      "summary": "A day earlier the CEO said he did not know or did not recall 260 times in response to questions.",
+      "publishedAt": null,
+      "tags": [
+        "Nvidia"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-mamdani-seeks-8-billion-tax-hike-on-wall-street-and-ny-s-rich",
+      "source": "Bloomberg",
+      "headline": "Zohran Mamdani is calling for more than $8 billion a year in new taxes",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/mamdani-seeks-8-billion-tax-hike-on-wall-street-and-ny-s-rich",
+      "summary": "The proposal targets New York City's highest earners and most profitable companies, a day after Governor Kathy Hochul proposed levies to fund universal childcare.",
+      "publishedAt": null,
+      "tags": [
+        "Taxes"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
+      "source": "Bloomberg",
+      "headline": "Donald Trump threatened to relocate US troops",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
+      "summary": "The threat covers troops in Asia, Europe and Africa and aid for Ukraine if lawmakers let government funding lapse.",
+      "publishedAt": null,
+      "tags": [
+        "Politics"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-bkv-to-buy-eagle-ford-shale-assets-from-sm-energy-for-2-billion",
+      "source": "Bloomberg",
+      "headline": "BKV surges 20% after the oil driller withdrew a proposed $475 million stock offering",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/bkv-to-buy-eagle-ford-shale-assets-from-sm-energy-for-2-billion",
+      "summary": "The offering was meant to help finance an acquisition and helped trigger a 36% plunge in the shares on Monday.",
+      "publishedAt": null,
+      "tags": [
+        "Energy"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-bat-sees-flat-profit-growth-in-2027-on-cost-of-living-pressure",
+      "source": "Bloomberg",
+      "headline": "British American Tobacco drops 4% in London",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/bat-sees-flat-profit-growth-in-2027-on-cost-of-living-pressure",
+      "summary": "The company said profit growth will remain at the low end of its target range.",
+      "publishedAt": null,
+      "tags": [
+        "Tobacco"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-bitcoin-bust-is-a-sideshow-to-wall-street-s-new-casino-economy",
+      "source": "Bloomberg",
+      "headline": "Wall Street is building an increasingly elaborate market for short-term bets on some of the most volatile assets in finance",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/bitcoin-bust-is-a-sideshow-to-wall-street-s-new-casino-economy",
+      "summary": "New products include leveraged ETFs on quantum computing and space stocks, KPI binary options, and perpetual futures tied to individual stocks.",
+      "publishedAt": null,
+      "tags": [
+        "Markets"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-michael-saylor-s-24-billion-crypto-hangover-fuels-backlash",
+      "source": "Bloomberg",
+      "headline": "Michael Saylor's Strategy is sitting on $24 billion of unrealized Bitcoin losses",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/michael-saylor-s-24-billion-crypto-hangover-fuels-backlash",
+      "summary": "The company paid an average of $75,409 per Bitcoin, which is trading below $48,000.",
       "publishedAt": null,
       "tags": [
         "Crypto"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
-      "source": "Bloomberg",
-      "headline": "Chinese stocks rebounded after leaders doubled down on a pledge to support the stock market",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
-      "summary": "Leaders also vowed to prioritize stabilizing employment, while Xi Jinping signaled caution about the outlook for next year.",
-      "publishedAt": null,
-      "tags": [
-        "China"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
-      "source": "Bloomberg",
-      "headline": "Anthropic CEO Dario Amodei said AI firms should not pause development",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins",
-      "summary": "He said a pause should happen only if there is a verifiable global slowdown that includes China.",
-      "publishedAt": null,
-      "tags": [
-        "Anthropic"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
-      "source": "Bloomberg",
-      "headline": "The Fed is expected to kick off a round of tightening by global central banks on Wednesday with a quarter-point increase",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes",
-      "summary": "The move is already priced in, so attention will be on the 2027 outlook, with the ECB and Bank of England expected to raise rates on Dec. 17 and the Bank of Japan possibly on Dec. 18.",
-      "publishedAt": null,
-      "tags": [
-        "Fed"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-      "source": "Bloomberg",
-      "headline": "Bond traders are divided over the Fed's path in 2027",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-      "summary": "Futures price in three hikes over the next several months, while HSBC has sketched 10-year yields as low as 3.5% or as high as 5.7%.",
-      "publishedAt": null,
-      "tags": [
-        "Bonds"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-investors-ditched-bullish-european-stocks-call-and-got-burned",
-      "source": "Bloomberg",
-      "headline": "Investors who yanked billions from European funds after the Iran war started proved to be mistaken",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
-      "summary": "WisdomTree UK's Aneeka Gupta said many asset managers sold Europe at the worst point.",
-      "publishedAt": null,
-      "tags": [
-        "Europe"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
-      "source": "Bloomberg",
-      "headline": "Neoclouds that supply AI computing power are set to spend roughly 40% less than previously forecast through 2030",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes",
-      "summary": "Bloomberg Intelligence cited challenges in financing, permitting and building data centers at firms that supply Microsoft and Meta.",
-      "publishedAt": null,
-      "tags": [
-        "AI"
       ],
       "symbols": []
     }
