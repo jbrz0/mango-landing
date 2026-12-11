@@ -1,29 +1,30 @@
 {
   "schemaVersion": 1,
   "kind": "briefing",
-  "asOfDate": "2026-12-10",
-  "generatedAt": "2026-12-10T08:41:39+07:00",
+  "asOfDate": "2026-12-11",
+  "generatedAt": "2026-12-11T08:34:01+07:00",
   "timezone": "Asia/Bangkok",
   "provenance": {
     "source": "Mango Atlas Grokbot daily intelligence",
-    "note": "Compiled 2026-12-10 BKK from Daily Briefing (~7:08 AM BKK), NQ Briefing (~7:19 AM BKK) and FX Briefing (~7:08 AM BKK), ForexFactory week calendar JSON (fetched Dec 10 6:05 AM BKK; High/Medium only, today onward; actuals not captured), the Mango Atlas Bloomberg Markets Daily summaries (Wednesday Dec 9 issue, latest available; no Dec 10 issue yet; publish times unknown; headline-only items without a summary skipped), and Yahoo Finance quote snapshots captured by the NQ and FX briefing jobs with their own timestamps. NQ short-term and medium-term sentiment were prose-only so left null. NQ conviction 'Low to Med' mapped to medium. FX support/resistance left empty. Premarket movers carry no numeric move. No invented prices, levels, or enums."
+    "note": "Compiled 2026-12-11 BKK from Daily Briefing (~7:03 AM BKK), NQ Briefing (~7:17 AM BKK) and FX Briefing (~7:04 AM BKK), ForexFactory week calendar JSON (fetched Dec 11 6:08 AM BKK; High/Medium only, today onward; actuals not captured), the Mango Atlas Bloomberg Markets Daily summaries (Thursday Dec 10 issue, latest available; publish times unknown; headline-only items skipped), and Yahoo Finance quote snapshots captured by the NQ and FX briefing jobs with their own timestamps. NQ short-term and medium-term sentiment were prose-only so left null. NQ conviction Med mapped to medium. FX support/resistance left empty. Premarket movers carry no numeric move. No invented prices, levels, or enums."
   },
   "overview": {
-    "sentiment": "neutral",
+    "sentiment": "bearish",
     "confidence": "medium",
     "volatilityOutlook": "rising",
-    "oneLineTake": "The hike was priced in but the hawkish 2027 path keeps rate and credit risk live, so expect volatility to creep higher even with indexes holding up.",
+    "oneLineTake": "A sharp equity drop, a contested Fed hike and shutdown risk point to expanding volatility, so respect tail risk and keep short premium sized small.",
     "themes": [
-      "Fed hiked 25bps in a unanimous 12-0 vote and the dots signal two more hikes in 2027 with a higher inflation outlook. Warsh said the Fed is not behind the curve.",
-      "Reaction was two-sided: stocks recovered off the lows into the close and Treasuries rallied on 2027 growth worries, while the dollar whipsawed.",
-      "Equities held up: QQQ closed at 653.69 (+0.61%) and SPY at 724.75 (+0.05%) on Dec 9, so tech led and the broad index was flat.",
-      "Rates stay restrictive: the 10-year Treasury yield was 5.01% on Dec 8, and Bank of Canada's dovish hike lifted Canadian bonds.",
-      "Housing is cracking under high mortgage rates: existing-home sales fell 6.2%, the lowest level since July 2010."
+      "Equities sold off hard on Dec 10: QQQ closed 632.60 (-3.23%) and SPY 703.50 (-2.93%), both well off the prior close.",
+      "The Fed raised rates and the bond market is questioning it. Headlines frame a possible policy error, with the 10-year at 4.92% as of Dec 9.",
+      "AI valuation stress is building. Goldman flags Nscale as a possible first crack in the Nvidia financing chain, with another 8 to 10% AI derating floated.",
+      "Liquidity is a growing worry, with commentary on market liquidity draining alongside a China credit crunch.",
+      "Commodities are tight: the aluminum squeeze escalated again even after LME intervention."
     ],
     "risks": [
-      "Hawkish dots reprice 2027 rate-path risk, and further tightening pressures long-duration equities.",
-      "Citadel Securities warns of a credit regime shift that could widen spreads, and Apollo flags stress among insurers.",
-      "Fed versus White House friction over rate cuts, plus tariff and shutdown headlines hitting bonds."
+      "US shutdown risk: the Senate megabill collapsed as GOP rebels joined Democrats, with a deadline hours away.",
+      "Policy error risk if the hike meets weakening growth and a hot core inflation mix.",
+      "Further AI and credit-linked deleveraging as liquidity thins into the weekend.",
+      "Geopolitics: Iran war consequences and Russia energy and grain supply headlines."
     ]
   },
   "markets": [
@@ -31,260 +32,260 @@
       "symbol": "NDX",
       "label": "NASDAQ-100 cash index",
       "instrumentType": "cash_index",
-      "price": 26852.44,
-      "changePct": 0.6034,
+      "price": 25980.12,
+      "changePct": -3.2486,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T05:15:59+07:00",
+      "updatedAt": "2026-12-11T05:15:59+07:00",
       "status": "delayed"
     },
     {
       "symbol": "NQ",
       "label": "E-mini Nasdaq 100 front-month futures (Yahoo NQ=F)",
       "instrumentType": "futures",
-      "price": 26993,
-      "changePct": 0.2051,
+      "price": 25847.25,
+      "changePct": -2.4291,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T07:04:58+07:00",
+      "updatedAt": "2026-12-11T07:03:07+07:00",
       "status": "delayed"
     },
     {
       "symbol": "DXY",
       "label": "ICE US Dollar Index",
       "instrumentType": "cash_index",
-      "price": 104.583,
-      "changePct": -0.1499,
+      "price": 105.697,
+      "changePct": 1.0005,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T06:04:59+07:00",
+      "updatedAt": "2026-12-11T06:04:59+07:00",
       "status": "delayed"
     },
     {
       "symbol": "US10Y",
       "label": "US 10-year Treasury yield",
       "instrumentType": "yield",
-      "price": 4.937,
-      "changePct": -1.3389,
+      "price": 4.929,
+      "changePct": -0.162,
       "unit": "percent",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T02:59:55+07:00",
+      "updatedAt": "2026-12-11T02:59:56+07:00",
       "status": "delayed"
     },
     {
       "symbol": "VIX",
       "label": "CBOE Volatility Index",
       "instrumentType": "volatility_index",
-      "price": 20.73,
-      "changePct": -5.0389,
+      "price": 26.23,
+      "changePct": 26.5316,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T04:15:01+07:00",
+      "updatedAt": "2026-12-11T04:15:01+07:00",
       "status": "delayed"
     },
     {
       "symbol": "VXN",
       "label": "CBOE NASDAQ 100 Volatility Index",
       "instrumentType": "volatility_index",
-      "price": 28.87,
-      "changePct": -5.3443,
+      "price": 34.14,
+      "changePct": 18.2542,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T04:15:01+07:00",
+      "updatedAt": "2026-12-11T04:15:01+07:00",
       "status": "delayed"
     },
     {
       "symbol": "GC",
       "label": "Gold front-month futures (Yahoo GC=F)",
       "instrumentType": "futures",
-      "price": 3849.7,
-      "changePct": 1.3853,
+      "price": 3691.6,
+      "changePct": -2.8986,
       "unit": "USD",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T06:56:23+07:00",
+      "updatedAt": "2026-12-11T06:52:29+07:00",
       "status": "delayed"
     },
     {
       "symbol": "EURUSD",
       "label": "EUR/USD spot",
       "instrumentType": "fx",
-      "price": 1.08897,
-      "changePct": 0.2178,
+      "price": 1.07712,
+      "changePct": -1.1094,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T07:06:08+07:00",
+      "updatedAt": "2026-12-11T07:02:10+07:00",
       "status": "delayed"
     },
     {
       "symbol": "USDJPY",
       "label": "USD/JPY spot",
       "instrumentType": "fx",
-      "price": 161.116,
-      "changePct": 0.2377,
+      "price": 161.522,
+      "changePct": 0.2657,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T07:06:39+07:00",
+      "updatedAt": "2026-12-11T07:02:51+07:00",
       "status": "delayed"
     },
     {
       "symbol": "AUDUSD",
       "label": "AUD/USD spot",
       "instrumentType": "fx",
-      "price": 0.65998,
-      "changePct": 0.3465,
+      "price": 0.65011,
+      "changePct": -1.5103,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T07:06:08+07:00",
+      "updatedAt": "2026-12-11T07:02:10+07:00",
       "status": "delayed"
     },
     {
       "symbol": "USDCHF",
       "label": "USD/CHF spot",
       "instrumentType": "fx",
-      "price": 0.85355,
-      "changePct": -0.2641,
+      "price": 0.86486,
+      "changePct": 1.3417,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-10T07:06:41+07:00",
+      "updatedAt": "2026-12-11T07:02:52+07:00",
       "status": "delayed"
     }
   ],
   "nq": {
-    "bias": "mildly_bullish",
+    "bias": "bearish",
     "conviction": "medium",
-    "regime": "Event-driven",
-    "summary": "The Fed hiked to 4.00% to 4.25% unanimously and the dots signal two more hikes next year, yet NDX cash closed +0.6% at 26,852 off a 26,352 low as semis led. Broadcom beat and guided above estimates after the bell, lifting NQ, so CPI decides whether the bounce extends. Thesis: mildly bullish, 5/10, buy dips above 26,786 before CPI; invalidation: NDX below 26,691. NDX levels: resistance 26,914, 27,000, 27,100; support 26,786, 26,691, 26,352.",
-    "primaryCatalyst": "US Core CPI at 8:30 PM BKK (forecast 0.2% m/m, 2.9% y/y vs 2.6% prior); SNB at 3:30 PM BKK.",
-    "primaryRisk": "Elevated: hot core CPI, Nvidia probe headlines.",
-    "overnight": "NQ holding 26,930 to 27,058; Broadcom and Nvidia firmer after hours; Senate failed to advance a funding bill, shutdown risk live.",
-    "macro": "10Y eased to 4.94% from 5.01% after the hike; the hawkish 2027 path keeps long-duration tech exposed to a hot CPI print.",
-    "volatility": "VIX 20.73 (-5.0%), VXN 28.87 (-5.3%); vol sold after the Fed. Dealer gamma: unavailable.",
+    "regime": "Volatile, risk-off",
+    "summary": "NDX cash fell 3.25% to 25,980, closing near its 25,947 low after AI financing fears (Nscale pause, Nvidia fines warning) met a hawkish Fed. NQ is extending lower in Asia with vol bid and the dollar up, so rallies are sells until 26,352 is reclaimed. Thesis: bearish, 6/10, sell rips below 26,352; invalidation: NDX above 26,691. NDX levels: resistance 26,352, 26,691, 26,852; support 25,947, 25,800, 25,500.",
+    "primaryCatalyst": "Fed Barkin and Goolsbee speak at 9:40 PM BKK; UK GDP at 2:00 PM BKK (forecast 0.1%).",
+    "primaryRisk": "Elevated: US funding deadline into the weekend, Hormuz headlines, AI credit stress.",
+    "overnight": "NQ futures 25,847, session range 25,821 to 26,012; Nikkei futures down about 3%; Iranian media report a tanker hit a mine east of Hormuz.",
+    "macro": "Fed hike with Warsh signaling no equity put; 10Y flat at 4.93% but DXY +1.0% tightens conditions on long-duration tech.",
+    "volatility": "VIX 26.23 (+26.5%), VXN 34.14 (+18.3%), both near session highs. Dealer gamma: unavailable.",
     "sentimentShortTerm": null,
     "sentimentMediumTerm": null,
     "megaCaps": [
       {
         "symbol": "NVDA",
-        "changePct": 2.2794,
-        "context": "Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": -5.4585,
+        "context": "Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:00:01+07:00"
+        "updatedAt": "2026-12-11T04:00:00+07:00"
       },
       {
         "symbol": "ORCL",
-        "changePct": 2.233,
-        "context": "Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": -2.6069,
+        "context": "Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:04:24+07:00"
+        "updatedAt": "2026-12-11T04:03:56+07:00"
       },
       {
         "symbol": "MSFT",
-        "changePct": -3.9821,
-        "context": "Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": -3.5576,
+        "context": "Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:00:01+07:00"
+        "updatedAt": "2026-12-11T04:00:01+07:00"
       },
       {
         "symbol": "TSLA",
-        "changePct": -4.2994,
-        "context": "Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": -0.3295,
+        "context": "Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:00:00+07:00"
+        "updatedAt": "2026-12-11T04:00:00+07:00"
       },
       {
         "symbol": "META",
-        "changePct": -1.4305,
-        "context": "Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": -0.281,
+        "context": "Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:00:01+07:00"
+        "updatedAt": "2026-12-11T04:00:01+07:00"
       },
       {
         "symbol": "AMZN",
-        "changePct": -0.7247,
-        "context": "Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": -2.9742,
+        "context": "Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:00:01+07:00"
+        "updatedAt": "2026-12-11T04:00:00+07:00"
       },
       {
         "symbol": "GOOGL",
-        "changePct": -0.7064,
-        "context": "Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": -3.7375,
+        "context": "Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:00:01+07:00"
+        "updatedAt": "2026-12-11T04:00:01+07:00"
       },
       {
         "symbol": "AAPL",
-        "changePct": -0.5028,
-        "context": "Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": -3.0772,
+        "context": "Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:00:01+07:00"
+        "updatedAt": "2026-12-11T04:00:01+07:00"
       }
     ],
     "semiconductors": [
       {
         "symbol": "SMH",
-        "changePct": 3.0385,
-        "context": "Chip ETF. Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": -5.1106,
+        "context": "Chip ETF. Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:00:00+07:00"
+        "updatedAt": "2026-12-11T04:00:00+07:00"
       },
       {
         "symbol": "MU",
-        "changePct": 11.1148,
-        "context": "Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": -3.9657,
+        "context": "Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:00:01+07:00"
+        "updatedAt": "2026-12-11T04:00:00+07:00"
       },
       {
         "symbol": "AVGO",
-        "changePct": 1.3876,
-        "context": "Broadcom reported after the bell: Q4 revenue $35.44B (est $34.88B), AI semis $22.3B, Q1 guide $38.7B (est $37.59B). Move shown is the regular-session close vs prior close. Wednesday Dec 9 regular-session close vs prior close.",
+        "changePct": 1.9882,
+        "context": "Lone holdout on its beat and raise. Thursday Dec 10 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-10T04:00:01+07:00"
+        "updatedAt": "2026-12-11T04:00:01+07:00"
       }
     ],
     "premarket": [
       {
-        "symbol": "AVGO",
+        "symbol": "NVDA",
         "changePct": null,
-        "context": "Beat and raise with a $20B buyback announced after the bell.",
+        "context": "Neocloud and AI infrastructure names under pressure on Nscale; Goldman sees Nscale as a possible first crack in Nvidia-backed financing.",
         "source": "Mango Atlas NQ Briefing",
         "updatedAt": null
       },
       {
-        "symbol": "NVDA",
+        "symbol": "GME",
         "changePct": null,
-        "context": "Filed its 10-Q disclosing a material weakness plus SEC, DOJ and Commerce probes.",
+        "context": "Filed to sell up to 600M shares.",
         "source": "Mango Atlas NQ Briefing",
         "updatedAt": null
       }
     ]
   },
   "fx": {
-    "macroPulse": "USD is softer into US CPI, with DXY at 104.58 (-0.15%) and the 10Y near 4.94% after the FOMC. Risk tone is steady, US equity futures are higher, and gold is bid at 3849.70 (+1.39%).",
+    "macroPulse": "USD bid across the board: DXY 105.70, up 1.0%, with gold down 2.9% and the 10Y steady near 4.93%. Risk tone weak in Asia: Nikkei futures down about 3% early and a tanker reportedly hit a mine near Hormuz per Iranian media.",
     "instruments": [
       {
         "symbol": "DXY",
-        "bias": "mildly_bearish",
-        "driver": "Dollar slipped 0.15% to 104.58 as yields eased from 5.00%.",
-        "posture": "Watch only into CPI, a soft print extends the downside.",
+        "bias": "bullish",
+        "driver": "Safe-haven USD demand as risk assets sell off and gold unwinds.",
+        "posture": "Watch only, extended after a 1% move.",
         "support": [],
         "resistance": [],
         "comments": null
       },
       {
         "symbol": "XAUUSD",
-        "bias": "bullish",
-        "driver": "Gold jumped 1.39% to 3849.70 on lower yields and a weaker dollar.",
-        "posture": "Buy dips toward 3840 while the 3866 high caps, stand aside through CPI.",
+        "bias": "bearish",
+        "driver": "Gold near 3,692, down 2.9%, pressured by the stronger dollar and a 4.9% 10Y.",
+        "posture": "Watch only, no edge until the selling slows.",
         "support": [],
         "resistance": [],
         "comments": null
       },
       {
         "symbol": "EURUSD",
-        "bias": "mildly_bullish",
-        "driver": "Pair is up 0.22% to 1.0890 on the softer dollar.",
-        "posture": "Watch only, 1.0900 is the first test.",
+        "bias": "mildly_bearish",
+        "driver": "Pair at 1.0771, down 1.1%, on broad USD strength.",
+        "posture": "Watch only, chop near 1.0760 lows.",
         "support": [],
         "resistance": [],
         "comments": null
@@ -292,26 +293,26 @@
       {
         "symbol": "USDJPY",
         "bias": "neutral",
-        "driver": "Up 0.24% to 161.12 with US yields lower, so the move is limited.",
-        "posture": "Watch only, chop below 161.70.",
+        "driver": "161.52, up 0.3%; yen support from risk off against a firm dollar.",
+        "posture": "Watch only, chop.",
         "support": [],
         "resistance": [],
         "comments": null
       },
       {
         "symbol": "AUDUSD",
-        "bias": "mildly_bullish",
-        "driver": "Up 0.35% to 0.6600 as risk holds firm and the dollar eases.",
-        "posture": "Watch only, 0.6605 is the nearby high.",
+        "bias": "bearish",
+        "driver": "0.6501, down 1.5%, hit by risk off and the USD move.",
+        "posture": "Watch only near 0.6494 lows.",
         "support": [],
         "resistance": [],
         "comments": null
       },
       {
         "symbol": "USDCHF",
-        "bias": "mildly_bearish",
-        "driver": "Down 0.26% to 0.8536 with the SNB decision at 3:30 PM BKK.",
-        "posture": "Watch only, the SNB can move this pair either way.",
+        "bias": "mildly_bullish",
+        "driver": "0.8649, up 1.3%, dollar strength outweighing franc haven demand.",
+        "posture": "Watch only, extended.",
         "support": [],
         "resistance": [],
         "comments": null
@@ -319,171 +320,6 @@
     ]
   },
   "events": [
-    {
-      "id": "2026-12-10-0200-usd-federal-funds-rate",
-      "datetime": "2026-12-10T02:00:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "high",
-      "title": "Federal Funds Rate",
-      "forecast": "4.25%",
-      "previous": "4.00%",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-10-0200-usd-fomc-economic-projections",
-      "datetime": "2026-12-10T02:00:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "high",
-      "title": "FOMC Economic Projections",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-10-0200-usd-fomc-statement",
-      "datetime": "2026-12-10T02:00:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "high",
-      "title": "FOMC Statement",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-10-0230-usd-fomc-press-conference",
-      "datetime": "2026-12-10T02:30:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "high",
-      "title": "FOMC Press Conference",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-10-1530-chf-snb-monetary-policy-assessment",
-      "datetime": "2026-12-10T15:30:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "CHF",
-      "country": "Switzerland",
-      "impact": "high",
-      "title": "SNB Monetary Policy Assessment",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-10-1530-chf-snb-policy-rate",
-      "datetime": "2026-12-10T15:30:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "CHF",
-      "country": "Switzerland",
-      "impact": "high",
-      "title": "SNB Policy Rate",
-      "forecast": "0.00%",
-      "previous": "0.00%",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-10-1600-chf-snb-press-conference",
-      "datetime": "2026-12-10T16:00:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "CHF",
-      "country": "Switzerland",
-      "impact": "high",
-      "title": "SNB Press Conference",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-10-2030-usd-core-cpi-m-m",
-      "datetime": "2026-12-10T20:30:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "high",
-      "title": "Core CPI m/m",
-      "forecast": "0.2%",
-      "previous": "0.3%",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-10-2030-usd-core-cpi-y-y",
-      "datetime": "2026-12-10T20:30:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "high",
-      "title": "Core CPI y/y",
-      "forecast": "2.9%",
-      "previous": "2.6%",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-10-2030-usd-cpi-m-m",
-      "datetime": "2026-12-10T20:30:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "high",
-      "title": "CPI m/m",
-      "forecast": "-0.1%",
-      "previous": "0.4%",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-10-2030-usd-cpi-y-y",
-      "datetime": "2026-12-10T20:30:00+07:00",
-      "date": "2026-12-10",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "high",
-      "title": "CPI y/y",
-      "forecast": "3.7%",
-      "previous": "3.7%",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
     {
       "id": "2026-12-11-1400-gbp-gdp-m-m",
       "datetime": "2026-12-11T14:00:00+07:00",
@@ -517,36 +353,83 @@
   ],
   "intelligence": [
     {
-      "id": "bbg-bond-investors-are-already-looking-ahead-to-a-fed-pivot",
+      "id": "bbg-warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put",
       "source": "Bloomberg",
-      "headline": "Bond Investors Are Already Looking Ahead to a Fed Pivot",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/bond-investors-are-already-looking-ahead-to-a-fed-pivot",
-      "summary": "Swap markets still price three quarter-point hikes by mid next year, but some traders are betting tighter financial conditions force the Fed to slow or cut sometime next year.",
+      "headline": "Don’t Count on Kevin Warsh to Stop This Selloff in Stocks",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put",
+      "summary": "Warsh said he is not terribly focused on equity markets, leading investors to doubt the Fed would cut rates to stop a sudden plunge in stocks.",
       "publishedAt": null,
       "tags": [
-        "Fed",
-        "Bonds"
+        "Fed"
       ],
       "symbols": []
     },
     {
       "id": "bbg-stock-market-today-dow-s-p-live-updates",
       "source": "Bloomberg",
-      "headline": "Tech stocks are slumping again",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
-      "summary": "Nvidia faces a deadline today for its delayed quarterly financials and is on track for six straight days of losses.",
+      "headline": "Stocks are falling",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+      "summary": "Tech shares led the losses after a pause in a high-stakes data center project brought strains in AI financing to the fore.",
       "publishedAt": null,
       "tags": [
-        "Tech"
+        "Stocks"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-lululemon-trims-outlook-in-new-ceo-s-first-earnings-report",
+      "id": "bbg-warsh-shrugs-off-trump-and-delivers-strong-message-on-inflation",
       "source": "Bloomberg",
-      "headline": "Lululemon falls 7.4%",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/lululemon-trims-outlook-in-new-ceo-s-first-earnings-report",
-      "summary": "Its new CEO warned the company needs another year to bounce back.",
+      "headline": "Fed Chairman Kevin Warsh vowed to bring inflation under control",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-shrugs-off-trump-and-delivers-strong-message-on-inflation",
+      "summary": "The central bank raised interest rates, and the latest consumer price data is due at 8:30 a.m. in Washington.",
+      "publishedAt": null,
+      "tags": [
+        "Fed"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+      "source": "Bloomberg",
+      "headline": "Nvidia warned it’s facing possible “material” fines",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+      "summary": "The warning is tied to an unidentified customer, Taiwan deliveries and possible violations of US export controls.",
+      "publishedAt": null,
+      "tags": [
+        "Nvidia"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
+      "source": "Bloomberg",
+      "headline": "Broadcom predicted a surge in revenue from AI computing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
+      "summary": "The outlook is fueled by optimism the chipmaker can steal market share from rival Nvidia.",
+      "publishedAt": null,
+      "tags": [
+        "AI"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg--lucky-eight-trader-leaves-a-calling-card-in-rates-market",
+      "source": "Bloomberg",
+      "headline": "A trader dubbed “Lucky Eight” is leaving a calling card in the interest-rate options market",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/-lucky-eight-trader-leaves-a-calling-card-in-rates-market",
+      "summary": "The trader is placing bets in blocks of 8,880 contracts.",
+      "publishedAt": null,
+      "tags": [
+        "Rates"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-adobe-projects-sales-that-miss-expectations-on-ai-competition",
+      "source": "Bloomberg",
+      "headline": "Adobe falls 5% in premarket trading",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/adobe-projects-sales-that-miss-expectations-on-ai-competition",
+      "summary": "The maker of software for creative professionals gave a disappointing sales forecast, a sign it is struggling to fend off AI competitors.",
       "publishedAt": null,
       "tags": [
         "Earnings"
@@ -554,38 +437,26 @@
       "symbols": []
     },
     {
-      "id": "bbg-petco-shares-plummet-as-pet-owners-pull-back-on-vet-visits-toys",
+      "id": "bbg-jpmorgan-strategist-sees-dark-side-of-america-s-betting-boom",
       "source": "Bloomberg",
-      "headline": "Petco falls 18% after cutting its outlook",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/petco-shares-plummet-as-pet-owners-pull-back-on-vet-visits-toys",
-      "summary": "The company cited a pullback in consumer spending.",
+      "headline": "Betting backlash",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/jpmorgan-strategist-sees-dark-side-of-america-s-betting-boom",
+      "summary": "JPMorgan strategist Michael Cembalest said the rapid expansion of legalized gambling shows mounting social and economic costs, raising the risk of a regulatory crackdown.",
       "publishedAt": null,
       "tags": [
-        "Earnings"
+        "Betting"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-bitcoin-s-descent-is-now-longest-on-record-as-ai-fears-linger",
+      "id": "bbg--unloved-europe-poised-for-stock-rally-in-2027-ubs-wealth-unit-says",
       "source": "Bloomberg",
-      "headline": "Bitcoin's bear market has broken a string of records",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-s-descent-is-now-longest-on-record-as-ai-fears-linger",
-      "summary": "At its low of $40,876 on Saturday, Bitcoin had lost about 68% of its value over 425 days, its longest descent from a record high.",
+      "headline": "European stocks are a better bet than US equities, says the investment chief of UBS’s $5 trillion wealth management arm",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/-unloved-europe-poised-for-stock-rally-in-2027-ubs-wealth-unit-says",
+      "summary": "Mark Haefele cited strong earnings growth and Europe being unloved as reasons it is higher on UBS's radar.",
       "publishedAt": null,
       "tags": [
-        "Crypto"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-wall-street-s-fear-of-2018-style-meltdown-misses-one-key-point",
-      "source": "Bloomberg",
-      "headline": "There's a lot of talk on Wall Street about the similarities with 2018",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-s-fear-of-2018-style-meltdown-misses-one-key-point",
-      "summary": "Bulls say the comparison falls short because the economy, powered by the AI boom, is far more resilient now.",
-      "publishedAt": null,
-      "tags": [
-        "Markets"
+        "Europe"
       ],
       "symbols": []
     }
