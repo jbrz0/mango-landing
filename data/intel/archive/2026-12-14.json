@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "kind": "briefing",
+  "asOfDate": "2026-12-14",
+  "generatedAt": "2026-12-14T08:39:17+07:00",
+  "timezone": "Asia/Bangkok",
+  "provenance": {
+    "source": "Mango Atlas Grokbot daily intelligence",
+    "note": "Compiled 2026-12-14 BKK from Daily Briefing (~7:08 AM BKK), NQ Briefing (~7:13 AM BKK) and FX Briefing (~7:09 AM BKK), ForexFactory week calendar JSON (fetched Dec 14 6:08 AM BKK; High/Medium only, today onward; actuals not captured), the Mango Atlas Bloomberg Markets Daily summaries (Friday Dec 11 issue, latest available; none published Dec 14; publish times unknown; headline-only items skipped), and Yahoo Finance quote snapshots captured by the NQ and FX briefing jobs with their own timestamps. NQ short-term and medium-term sentiment were prose-only so left null. NQ conviction Low mapped to low; NQ bias neutral per thesis (mild upside lean noted in summary). FX support/resistance left empty. Premarket movers carry no numeric move. No invented prices, levels, or enums."
+  },
+  "overview": {
+    "sentiment": "neutral",
+    "confidence": "medium",
+    "volatilityOutlook": "stable",
+    "oneLineTake": "Tech bounced into the weekend but AI leadership is fractured and yields near 5% cap the upside, so stay neutral and sell premium only on rallies.",
+    "themes": [
+      "Friday close was constructive: QQQ +1.26% to 640.57, SPY +0.25% to 705.29, so tech led while the broad index lagged.",
+      "AI trade is splitting. Commentary flags a neocloud panic and an Nvidia unwind leaving chips oversold, while Broadcom and datacenter power spending draw bids.",
+      "Rates stay the macro anchor: the 10-year sat at 4.93% on Dec 10, and the debate is whether the yield premium has peaked and whether the Fed is a policy risk.",
+      "Geopolitics: Iran attacks on Gulf of Oman shipping and Israel's leadership change keep oil and risk premia in play.",
+      "Washington: the Senate megabill was scrapped and only a few legislative days remain for the NDAA."
+    ],
+    "risks": [
+      "Further AI and semis unwinding after a strong QQQ session can reverse quickly.",
+      "Energy shipping disruption could lift oil and inflation expectations.",
+      "Recession 2027 and housing weakness narratives, with high mortgage rates hitting home sales.",
+      "Treasury yield spike near 5% pressuring long duration equities."
+    ]
+  },
+  "markets": [
+    {
+      "symbol": "NDX",
+      "label": "NASDAQ-100 cash index",
+      "instrumentType": "cash_index",
+      "price": 26312.85,
+      "changePct": 1.2807,
+      "unit": "points",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-12T05:15:59+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "NQ",
+      "label": "E-mini Nasdaq 100 front-month futures (Yahoo NQ=F)",
+      "instrumentType": "futures",
+      "price": 26349.25,
+      "changePct": 0.1016,
+      "unit": "points",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-14T06:59:21+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "DXY",
+      "label": "ICE US Dollar Index",
+      "instrumentType": "cash_index",
+      "price": 105.487,
+      "changePct": -0.0218,
+      "unit": "points",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-14T06:57:56+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "US10Y",
+      "label": "US 10-year Treasury yield",
+      "instrumentType": "yield",
+      "price": 4.883,
+      "changePct": -0.9333,
+      "unit": "percent",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-12T02:59:55+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "VIX",
+      "label": "CBOE Volatility Index",
+      "instrumentType": "volatility_index",
+      "price": 23.25,
+      "changePct": -11.361,
+      "unit": "points",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-12T04:15:01+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "VXN",
+      "label": "CBOE NASDAQ 100 Volatility Index",
+      "instrumentType": "volatility_index",
+      "price": 31.02,
+      "changePct": -9.1388,
+      "unit": "points",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-12T04:15:01+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "GC",
+      "label": "Gold front-month futures (Yahoo GC=F)",
+      "instrumentType": "futures",
+      "price": 3760.7,
+      "changePct": 0.4541,
+      "unit": "USD",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-14T06:57:50+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "EURUSD",
+      "label": "EUR/USD spot",
+      "instrumentType": "fx",
+      "price": 1.07852,
+      "changePct": 0.2157,
+      "unit": "rate",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-14T07:07:44+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "USDJPY",
+      "label": "USD/JPY spot",
+      "instrumentType": "fx",
+      "price": 161.449,
+      "changePct": -0.0687,
+      "unit": "rate",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-14T07:07:57+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "AUDUSD",
+      "label": "AUD/USD spot",
+      "instrumentType": "fx",
+      "price": 0.65236,
+      "changePct": 0.4756,
+      "unit": "rate",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-14T07:07:44+07:00",
+      "status": "delayed"
+    },
+    {
+      "symbol": "USDCHF",
+      "label": "USD/CHF spot",
+      "instrumentType": "fx",
+      "price": 0.86281,
+      "changePct": -0.2589,
+      "unit": "rate",
+      "source": "Yahoo Finance",
+      "updatedAt": "2026-12-14T07:07:58+07:00",
+      "status": "delayed"
+    }
+  ],
+  "nq": {
+    "bias": "neutral",
+    "conviction": "low",
+    "regime": "Volatile, relief bounce",
+    "summary": "NDX cash bounced 1.28% Friday to 26,313, led by AVGO, META and semis as vol came off hard. NQ is flat to slightly up in early Asia, but AI financing worries and new US chip export curbs keep this a bounce inside a downtrend until 26,691 is reclaimed. Thesis: neutral, 5/10, fade extremes of range; invalidation: NDX above 26,691 or below 25,800. NDX levels: resistance 26,352, 26,497, 26,691; support 25,980, 25,947, 25,800.",
+    "primaryCatalyst": "Fed Musalem and Canada CPI at 8:30 PM BKK.",
+    "primaryRisk": "Normal; chip export headlines.",
+    "overnight": "NQ futures 26,349 (+0.1%), session range 26,329 to 26,477; Nikkei futures up about 1.6% early; Japan Tankan beat on large manufacturers (27 vs est 26).",
+    "macro": "Fed in hiking mode with the 10Y near 4.9% caps multiples; dollar flat at 105.5, oil premium easing.",
+    "volatility": "VIX 23.25 (-11.4%), VXN 31.02 (-9.1%), VXN still above 30. Dealer gamma: unavailable.",
+    "sentimentShortTerm": null,
+    "sentimentMediumTerm": null,
+    "megaCaps": [
+      {
+        "symbol": "AVGO",
+        "changePct": 8.7212,
+        "context": "Friday Dec 11 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-12T04:00:01+07:00"
+      },
+      {
+        "symbol": "META",
+        "changePct": 5.8521,
+        "context": "Friday Dec 11 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-12T04:00:01+07:00"
+      },
+      {
+        "symbol": "NVDA",
+        "changePct": 1.5609,
+        "context": "Friday Dec 11 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-12T04:00:00+07:00"
+      },
+      {
+        "symbol": "AMZN",
+        "changePct": 1.0004,
+        "context": "Friday Dec 11 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-12T04:00:01+07:00"
+      },
+      {
+        "symbol": "GOOGL",
+        "changePct": -1.1508,
+        "context": "Friday Dec 11 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-12T04:00:00+07:00"
+      },
+      {
+        "symbol": "AAPL",
+        "changePct": -0.8142,
+        "context": "Friday Dec 11 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-12T04:00:01+07:00"
+      },
+      {
+        "symbol": "MSFT",
+        "changePct": -0.3827,
+        "context": "Friday Dec 11 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-12T04:00:01+07:00"
+      }
+    ],
+    "semiconductors": [
+      {
+        "symbol": "SMH",
+        "changePct": 3.2746,
+        "context": "Chip ETF. Friday Dec 11 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-12T04:00:00+07:00"
+      },
+      {
+        "symbol": "MU",
+        "changePct": 6.619,
+        "context": "Friday Dec 11 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-12T04:00:01+07:00"
+      }
+    ],
+    "premarket": []
+  },
+  "fx": {
+    "macroPulse": "USD flat: DXY 105.49 (-0.02%), 10Y yield 4.88% after Friday's pullback, gold up 0.45% to 3,761. Asia risk tone better: Nikkei futures up about 1.6% early, with Gulf of Oman shipping tension still a background risk.",
+    "instruments": [
+      {
+        "symbol": "DXY",
+        "bias": "neutral",
+        "driver": "Index is unchanged at 105.49 while yields eased and risk tone improved.",
+        "posture": "Watch only, chop.",
+        "support": [],
+        "resistance": [],
+        "comments": null
+      },
+      {
+        "symbol": "XAUUSD",
+        "bias": "mildly_bullish",
+        "driver": "Gold at 3,761, up 0.45%, helped by lower 10Y yield at 4.88%.",
+        "posture": "Watch only, wait for a hold above the 3,764 high.",
+        "support": [],
+        "resistance": [],
+        "comments": null
+      },
+      {
+        "symbol": "EURUSD",
+        "bias": "mildly_bullish",
+        "driver": "Pair at 1.0785, up 0.22%, with the dollar index flat.",
+        "posture": "Watch only, no clear edge.",
+        "support": [],
+        "resistance": [],
+        "comments": null
+      },
+      {
+        "symbol": "USDJPY",
+        "bias": "neutral",
+        "driver": "161.45, down 0.07%, with a softer 10Y and improved Asia risk tone offsetting each other.",
+        "posture": "Watch only, chop.",
+        "support": [],
+        "resistance": [],
+        "comments": null
+      },
+      {
+        "symbol": "AUDUSD",
+        "bias": "mildly_bullish",
+        "driver": "0.6524, up 0.48%, supported by the better Asia equity tone.",
+        "posture": "Watch only, extended after the gain.",
+        "support": [],
+        "resistance": [],
+        "comments": null
+      },
+      {
+        "symbol": "USDCHF",
+        "bias": "mildly_bearish",
+        "driver": "0.8628, down 0.26%, as safe-haven demand eases.",
+        "posture": "Watch only, chop.",
+        "support": [],
+        "resistance": [],
+        "comments": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "2026-12-14-2030-cad-cpi-m-m",
+      "datetime": "2026-12-14T20:30:00+07:00",
+      "date": "2026-12-14",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "CAD",
+      "country": "Canada",
+      "impact": "high",
+      "title": "CPI m/m",
+      "forecast": "-0.4%",
+      "previous": "0.2%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-14-2030-cad-median-cpi-y-y",
+      "datetime": "2026-12-14T20:30:00+07:00",
+      "date": "2026-12-14",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "CAD",
+      "country": "Canada",
+      "impact": "high",
+      "title": "Median CPI y/y",
+      "forecast": "2.1%",
+      "previous": "2.0%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-14-2030-cad-trimmed-cpi-y-y",
+      "datetime": "2026-12-14T20:30:00+07:00",
+      "date": "2026-12-14",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "CAD",
+      "country": "Canada",
+      "impact": "high",
+      "title": "Trimmed CPI y/y",
+      "forecast": "1.9%",
+      "previous": "1.8%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-14-2030-cad-common-cpi-y-y",
+      "datetime": "2026-12-14T20:30:00+07:00",
+      "date": "2026-12-14",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "CAD",
+      "country": "Canada",
+      "impact": "medium",
+      "title": "Common CPI y/y",
+      "forecast": "2.6%",
+      "previous": "2.5%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-15-1400-gbp-unemployment-rate",
+      "datetime": "2026-12-15T14:00:00+07:00",
+      "date": "2026-12-15",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "impact": "high",
+      "title": "Unemployment Rate",
+      "forecast": "4.6%",
+      "previous": "4.6%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-15-1400-gbp-average-earnings-index-3m-y",
+      "datetime": "2026-12-15T14:00:00+07:00",
+      "date": "2026-12-15",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "impact": "medium",
+      "title": "Average Earnings Index 3m/y",
+      "forecast": "3.4%",
+      "previous": "3.6%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-15-2030-usd-core-ppi-m-m",
+      "datetime": "2026-12-15T20:30:00+07:00",
+      "date": "2026-12-15",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "high",
+      "title": "Core PPI m/m",
+      "forecast": "0.2%",
+      "previous": "0.3%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-15-2030-usd-ppi-m-m",
+      "datetime": "2026-12-15T20:30:00+07:00",
+      "date": "2026-12-15",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "high",
+      "title": "PPI m/m",
+      "forecast": "-0.2%",
+      "previous": "0.3%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-16-0220-cad-boc-gov-macklem-speaks",
+      "datetime": "2026-12-16T02:20:00+07:00",
+      "date": "2026-12-16",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "CAD",
+      "country": "Canada",
+      "impact": "medium",
+      "title": "BOC Gov Macklem Speaks",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-16-1400-gbp-cpi-y-y",
+      "datetime": "2026-12-16T14:00:00+07:00",
+      "date": "2026-12-16",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "impact": "high",
+      "title": "CPI y/y",
+      "forecast": "3.7%",
+      "previous": "3.6%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-16-1515-eur-french-flash-manufacturing-pmi",
+      "datetime": "2026-12-16T15:15:00+07:00",
+      "date": "2026-12-16",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "medium",
+      "title": "French Flash Manufacturing PMI",
+      "forecast": "48.0",
+      "previous": "47.9",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-16-1515-eur-french-flash-services-pmi",
+      "datetime": "2026-12-16T15:15:00+07:00",
+      "date": "2026-12-16",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "medium",
+      "title": "French Flash Services PMI",
+      "forecast": "48.1",
+      "previous": "46.6",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-16-1530-eur-german-flash-manufacturing-pmi",
+      "datetime": "2026-12-16T15:30:00+07:00",
+      "date": "2026-12-16",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "medium",
+      "title": "German Flash Manufacturing PMI",
+      "forecast": "54.8",
+      "previous": "55.0",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-16-1530-eur-german-flash-services-pmi",
+      "datetime": "2026-12-16T15:30:00+07:00",
+      "date": "2026-12-16",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "medium",
+      "title": "German Flash Services PMI",
+      "forecast": "54.7",
+      "previous": "54.0",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-16-1630-gbp-flash-manufacturing-pmi",
+      "datetime": "2026-12-16T16:30:00+07:00",
+      "date": "2026-12-16",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "impact": "medium",
+      "title": "Flash Manufacturing PMI",
+      "forecast": "52.9",
+      "previous": "52.7",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-16-1630-gbp-flash-services-pmi",
+      "datetime": "2026-12-16T16:30:00+07:00",
+      "date": "2026-12-16",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "impact": "medium",
+      "title": "Flash Services PMI",
+      "forecast": "53.0",
+      "previous": "52.0",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-16-2030-usd-core-retail-sales-m-m",
+      "datetime": "2026-12-16T20:30:00+07:00",
+      "date": "2026-12-16",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "high",
+      "title": "Core Retail Sales m/m",
+      "forecast": "-0.1%",
+      "previous": "0.6%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-16-2030-usd-retail-sales-m-m",
+      "datetime": "2026-12-16T20:30:00+07:00",
+      "date": "2026-12-16",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "high",
+      "title": "Retail Sales m/m",
+      "forecast": "0.0%",
+      "previous": "0.2%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-0445-nzd-gdp-q-q",
+      "datetime": "2026-12-17T04:45:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "NZD",
+      "country": "New Zealand",
+      "impact": "high",
+      "title": "GDP q/q",
+      "forecast": "0.5%",
+      "previous": "0.2%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-0730-aud-employment-change",
+      "datetime": "2026-12-17T07:30:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "AUD",
+      "country": "Australia",
+      "impact": "high",
+      "title": "Employment Change",
+      "forecast": "20.5K",
+      "previous": "-43.5K",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-0730-aud-unemployment-rate",
+      "datetime": "2026-12-17T07:30:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "AUD",
+      "country": "Australia",
+      "impact": "high",
+      "title": "Unemployment Rate",
+      "forecast": "4.9%",
+      "previous": "4.9%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-1815-eur-eu-economic-summit",
+      "datetime": "2026-12-17T18:15:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "medium",
+      "title": "EU Economic Summit",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-1900-gbp-monetary-policy-summary",
+      "datetime": "2026-12-17T19:00:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "impact": "high",
+      "title": "Monetary Policy Summary",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-1900-gbp-mpc-official-bank-rate-votes",
+      "datetime": "2026-12-17T19:00:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "impact": "high",
+      "title": "MPC Official Bank Rate Votes",
+      "forecast": "6-0-3",
+      "previous": "9-0-0",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-1900-gbp-official-bank-rate",
+      "datetime": "2026-12-17T19:00:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "impact": "high",
+      "title": "Official Bank Rate",
+      "forecast": "4.25%",
+      "previous": "4.00%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-2015-eur-main-refinancing-rate",
+      "datetime": "2026-12-17T20:15:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "high",
+      "title": "Main Refinancing Rate",
+      "forecast": "2.90%",
+      "previous": "2.65%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-2015-eur-monetary-policy-statement",
+      "datetime": "2026-12-17T20:15:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "high",
+      "title": "Monetary Policy Statement",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-2030-usd-philly-fed-manufacturing-index",
+      "datetime": "2026-12-17T20:30:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "medium",
+      "title": "Philly Fed Manufacturing Index",
+      "forecast": "11.8",
+      "previous": "6.3",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-17-2045-eur-ecb-press-conference",
+      "datetime": "2026-12-17T20:45:00+07:00",
+      "date": "2026-12-17",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "high",
+      "title": "ECB Press Conference",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-18-1030-jpy-boj-policy-rate",
+      "datetime": "2026-12-18T10:30:00+07:00",
+      "date": "2026-12-18",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "JPY",
+      "country": "Japan",
+      "impact": "high",
+      "title": "BOJ Policy Rate",
+      "forecast": "<1.50%",
+      "previous": "<1.25%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-18-1030-jpy-monetary-policy-statement",
+      "datetime": "2026-12-18T10:30:00+07:00",
+      "date": "2026-12-18",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "JPY",
+      "country": "Japan",
+      "impact": "high",
+      "title": "Monetary Policy Statement",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-18-1330-jpy-boj-press-conference",
+      "datetime": "2026-12-18T13:30:00+07:00",
+      "date": "2026-12-18",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "JPY",
+      "country": "Japan",
+      "impact": "high",
+      "title": "BOJ Press Conference",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-18-1400-gbp-retail-sales-m-m",
+      "datetime": "2026-12-18T14:00:00+07:00",
+      "date": "2026-12-18",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "GBP",
+      "country": "United Kingdom",
+      "impact": "medium",
+      "title": "Retail Sales m/m",
+      "forecast": "-0.2%",
+      "previous": "0.7%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-18-1815-eur-eu-economic-summit",
+      "datetime": "2026-12-18T18:15:00+07:00",
+      "date": "2026-12-18",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "EUR",
+      "country": "Euro Area",
+      "impact": "medium",
+      "title": "EU Economic Summit",
+      "forecast": null,
+      "previous": null,
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-18-2200-usd-revised-uom-consumer-sentiment",
+      "datetime": "2026-12-18T22:00:00+07:00",
+      "date": "2026-12-18",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "medium",
+      "title": "Revised UoM Consumer Sentiment",
+      "forecast": "55.8",
+      "previous": "55.7",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    },
+    {
+      "id": "2026-12-18-2200-usd-revised-uom-inflation-expectations",
+      "datetime": "2026-12-18T22:00:00+07:00",
+      "date": "2026-12-18",
+      "timeLabel": null,
+      "timezone": "Asia/Bangkok",
+      "currency": "USD",
+      "country": "United States",
+      "impact": "medium",
+      "title": "Revised UoM Inflation Expectations",
+      "forecast": null,
+      "previous": "3.5%",
+      "actual": null,
+      "source": "https://www.forexfactory.com/calendar"
+    }
+  ],
+  "intelligence": [
+    {
+      "id": "bbg-stock-market-today-dow-s-p-live-updates",
+      "source": "Bloomberg",
+      "headline": "US stock futures fluctuated",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+      "summary": "Markets showed signs of selling fatigue following yesterday’s 3.3% slump in the Nasdaq 100.",
+      "publishedAt": null,
+      "tags": [
+        "Stocks"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-latest-oil-market-news-and-analysis-for-dec-11",
+      "source": "Bloomberg",
+      "headline": "The most surprising move is a 5% plunge in oil futures",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
+      "summary": "Traders cited robust supply, plus a new prime minister in Israel that may change the course of the Iran war.",
+      "publishedAt": null,
+      "tags": [
+        "Oil"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
+      "source": "Bloomberg",
+      "headline": "Texas delayed 18 AI-related developments",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
+      "summary": "The projects involve 11 gigawatts of electricity demand, the equivalent of almost a dozen nuclear reactors, adding to worries about a slowdown in the data center buildout.",
+      "publishedAt": null,
+      "tags": [
+        "AI"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-dollar-set-for-longest-weekly-run-since-trump-2024-election-win",
+      "source": "Bloomberg",
+      "headline": "Bets on higher US interest rates have sent the dollar on a tear",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/dollar-set-for-longest-weekly-run-since-trump-2024-election-win",
+      "summary": "The US currency is on the cusp of finishing a seven-week win streak, the longest run in two years.",
+      "publishedAt": null,
+      "tags": [
+        "Fx"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-quant-hedge-fund-cfm-set-to-reopen-strategy-closed-for-a-decade",
+      "source": "Bloomberg",
+      "headline": "One of France’s biggest hedge funds, Capital Fund Management, is preparing to reopen a strategy to new money after more than 10 years",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/quant-hedge-fund-cfm-set-to-reopen-strategy-closed-for-a-decade",
+      "summary": "CFM President Philippe Jordan said he has never seen this much interest in quant.",
+      "publishedAt": null,
+      "tags": [
+        "Hedge",
+        "Funds"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+      "source": "Bloomberg",
+      "headline": "The Jensen bump fades",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+      "summary": "The one-day $952 billion rally spurred by the decision to reinstate Jensen Huang as CEO has virtually disappeared, and the shares have plunged 33% so far this year.",
+      "publishedAt": null,
+      "tags": [
+        "Nvidia"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-principal-security-incident-forces-blackouts-at-amex-mccormick",
+      "source": "Bloomberg",
+      "headline": "Principal Financial Group declines 8.1% in premarket trading",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/principal-security-incident-forces-blackouts-at-amex-mccormick",
+      "summary": "The insurer took some of its systems offline last week after a security incident.",
+      "publishedAt": null,
+      "tags": [
+        "Stocks"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-investors-are-quietly-preparing-for-le-pen-presidency-in-france",
+      "source": "Bloomberg",
+      "headline": "Markets prepare for Le Pen",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/investors-are-quietly-preparing-for-le-pen-presidency-in-france",
+      "summary": "Investors are coming around to the idea that a Marine Le Pen presidency could potentially bring stability to France after years of political paralysis.",
+      "publishedAt": null,
+      "tags": [
+        "France"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-fed-ecb-boe-consider-rate-hikes-to-counter-inflation-supply-shocks",
+      "source": "Bloomberg",
+      "headline": "Word from Wall Street: “Their patience has worn off.”",
+      "url": "https://www.bloomberg.com/news/features/2026-12-10/fed-ecb-boe-consider-rate-hikes-to-counter-inflation-supply-shocks",
+      "summary": "Former Fed Vice Chair Don Kohn said central bankers now agree that waiting out inflation shocks is no longer an option.",
+      "publishedAt": null,
+      "tags": [
+        "Fed"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-why-debt-worries-will-dominate-2027-as-interest-rates-continue-to-climb",
+      "source": "Bloomberg",
+      "headline": "One number to start your day: 377 BC",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/why-debt-worries-will-dominate-2027-as-interest-rates-continue-to-climb",
+      "summary": "That is when the first recorded sovereign debt crisis engulfed a bunch of Greek island-states, including Mykonos and Naxos.",
+      "publishedAt": null,
+      "tags": [
+        "Debt"
+      ],
+      "symbols": []
+    }
+  ]
+}
