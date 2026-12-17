@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
   "kind": "briefing",
-  "asOfDate": "2026-12-16",
-  "generatedAt": "2026-12-16T08:36:21+07:00",
+  "asOfDate": "2026-12-17",
+  "generatedAt": "2026-12-17T08:38:53+07:00",
   "timezone": "Asia/Bangkok",
   "provenance": {
     "source": "Mango Atlas Grokbot daily intelligence",
-    "note": "Compiled 2026-12-16 BKK from Daily Briefing (~7:06 AM BKK), NQ Briefing (~7:11 AM BKK) and FX Briefing (~7:05 AM BKK), ForexFactory week calendar JSON (fetched Dec 16 6:09 AM BKK; High/Medium only, today onward; actuals not captured), the Mango Atlas Bloomberg Markets Daily summaries (Tuesday Dec 15 issue, latest available; publish times unknown; non-Bloomberg links and headline-only items skipped), and Yahoo Finance quote snapshots captured by the NQ and FX briefing jobs with their own timestamps. NQ conviction Low to Med mapped to medium. Overview confidence Medium mapped to medium. NQ short-term and medium-term sentiment were prose-only so left null. FX support/resistance left empty; EURUSD brief label neutral, mild upside mapped to neutral. ORCL premarket carries no numeric move. No invented prices, levels, or enums."
+    "note": "Compiled 2026-12-17 BKK from Daily Briefing (~7:10 AM BKK), NQ Briefing (~7:13 AM BKK) and FX Briefing (~7:07 AM BKK), ForexFactory week calendar JSON (fetched Dec 17 6:09 AM BKK; High/Medium only, today onward; actuals not captured), the Mango Atlas Bloomberg Markets Daily summaries (Wednesday Dec 16 issue, latest available; publish times unknown; non-Bloomberg links and headline-only items skipped), and Yahoo Finance quote snapshots captured by the NQ and FX briefing jobs with their own timestamps. NQ conviction Low to Med mapped to medium. Overview sentiment Neutral, confidence Medium, volatility outlook Rising. NQ short-term and medium-term sentiment were prose-only so left null. NQ premarket was none. FX support/resistance left empty. No invented prices, levels, or enums."
   },
   "overview": {
-    "sentiment": "bearish",
+    "sentiment": "neutral",
     "confidence": "medium",
     "volatilityOutlook": "rising",
-    "oneLineTake": "A one-day drop of over 1% in SPY with services inflation still firm and credit worries building favors defined risk and wider short strikes until the tape stabilizes.",
+    "oneLineTake": "A chip-led rebound repaired one session, but higher yields, a firmer dollar, bank stress, and Friday's triple witching keep short premium exposed to another pickup in volatility.",
     "themes": [
-      "Equities sold off on Dec 15: SPY closed 688.57 (-1.27%) and QQQ 626.53 (-0.83%), both near the lows of the session after opening higher.",
-      "Fed liquidity versus tight conditions is the dominant narrative. Commentary centers on the Fed adding liquidity while financial conditions tighten, with credit market stress questions rising.",
-      "Inflation mix is uneven: PPI fell 0.1% but services prices rose 0.5%, which keeps the rate path debate alive. The 10-year yield was last printed at 4.86% (Dec 14).",
-      "AI trade is under scrutiny: headlines focus on software disruption risk, Adobe deceleration, and who pays for AI agents.",
-      "Oil is soft with WTI under $80, a growth signal rather than a clean tailwind for stocks. A BoE decision is due."
+      "Stocks rebounded on Dec 16 after two down days. SPY closed at 696.15 (+1.10%) and QQQ at 638.94 (+1.98%). Chipmakers led after Beijing's readout said the US is willing to export more chips to China, and Apple's $8.5 billion memory deal with Micron added to the bid.",
+      "The bounce is narrow. Banks are on a record losing streak and the sector is in a bear market. Crypto and homebuilders stumbled, and Strategy hit fresh lows.",
+      "Yields and the dollar rose alongside equities. The 10-year yield climbed as investors weighed flat November retail sales, with real sales up 0.1%. The last official 10-year print is 4.84% (Dec 15).",
+      "Fed policy is still the backdrop. Williams pointed to more hikes earlier in the week, while Bowman said it is important to watch conditions before hiking again. Core producer prices keep the sticky inflation debate open.",
+      "Year-end damage is still visible: the Dow snapped a five-day slide, and the S&P 500 is on pace to book losses in each of the final four months of the year for the first time since 1941."
     ],
     "risks": [
-      "Credit and funding stress if liquidity support fades while conditions stay tight.",
-      "Further AI and software multiple compression after a weak tape in growth names.",
-      "Sticky services inflation limiting the Fed's room to ease, with the debt ceiling theme resurfacing.",
-      "Geopolitics (Ukraine, Russia, Syria oil flows) and a possible US cold blast affecting energy."
+      "Friday is triple witching, and Micron earnings plus Lutnick's testimony today can reprice the chip rebound.",
+      "Rising yields and a surging dollar can cap the relief rally if hike expectations rebuild.",
+      "Bank sector stress, a frozen housing market, and crypto weakness can spill back into broader risk appetite.",
+      "AI sentiment is unstable. The hardware rebound sits next to software disruption worries and questions about circular chip financing."
     ]
   },
   "markets": [
@@ -32,272 +32,271 @@
       "symbol": "NDX",
       "label": "NASDAQ-100 cash index",
       "instrumentType": "cash_index",
-      "price": 25728.48,
-      "changePct": -0.8599,
+      "price": 26252.68,
+      "changePct": 2.0374,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T05:15:59+07:00",
+      "updatedAt": "2026-12-17T05:15:59+07:00",
       "status": "delayed"
     },
     {
       "symbol": "NQ",
       "label": "E-mini Nasdaq 100 front-month futures (Yahoo NQ=F)",
       "instrumentType": "futures",
-      "price": 25975,
-      "changePct": -0.0471,
+      "price": 26600.25,
+      "changePct": 3.308,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T06:56:44+07:00",
+      "updatedAt": "2026-12-17T06:59:30+07:00",
       "status": "delayed"
     },
     {
       "symbol": "DXY",
       "label": "ICE US Dollar Index",
       "instrumentType": "cash_index",
-      "price": 105.807,
-      "changePct": -0.1067,
+      "price": 106.586,
+      "changePct": 0.8191,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T06:04:59+07:00",
+      "updatedAt": "2026-12-17T06:04:58+07:00",
       "status": "delayed"
     },
     {
       "symbol": "US10Y",
       "label": "US 10-year Treasury yield",
       "instrumentType": "yield",
-      "price": 4.839,
-      "changePct": -0.4116,
+      "price": 4.895,
+      "changePct": 1.1573,
       "unit": "percent",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T02:59:54+07:00",
+      "updatedAt": "2026-12-17T02:59:55+07:00",
       "status": "delayed"
     },
     {
       "symbol": "VIX",
       "label": "CBOE Volatility Index",
       "instrumentType": "volatility_index",
-      "price": 25.4,
-      "changePct": 3.2101,
+      "price": 23.77,
+      "changePct": -6.4173,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T04:15:01+07:00",
+      "updatedAt": "2026-12-17T04:15:01+07:00",
       "status": "delayed"
     },
     {
       "symbol": "VXN",
       "label": "CBOE NASDAQ 100 Volatility Index",
       "instrumentType": "volatility_index",
-      "price": 32.04,
-      "changePct": 1.0088,
+      "price": 30.5,
+      "changePct": -4.8065,
       "unit": "points",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T04:15:01+07:00",
+      "updatedAt": "2026-12-17T04:15:01+07:00",
       "status": "delayed"
     },
     {
       "symbol": "GC",
       "label": "Gold front-month futures (Yahoo GC=F)",
       "instrumentType": "futures",
-      "price": 3718.6,
-      "changePct": 0.786,
+      "price": 3680,
+      "changePct": -1.5543,
       "unit": "USD",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T06:53:37+07:00",
+      "updatedAt": "2026-12-17T06:52:16+07:00",
       "status": "delayed"
     },
     {
       "symbol": "EURUSD",
       "label": "EUR/USD spot",
       "instrumentType": "fx",
-      "price": 1.07631,
-      "changePct": 0.1851,
+      "price": 1.06746,
+      "changePct": -0.8118,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T07:03:43+07:00",
+      "updatedAt": "2026-12-17T07:01:43+07:00",
       "status": "delayed"
     },
     {
       "symbol": "USDJPY",
       "label": "USD/JPY spot",
       "instrumentType": "fx",
-      "price": 161.749,
-      "changePct": -0.008,
+      "price": 162.1,
+      "changePct": 0.3342,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T07:03:47+07:00",
+      "updatedAt": "2026-12-17T07:02:19+07:00",
       "status": "delayed"
     },
     {
       "symbol": "AUDUSD",
       "label": "AUD/USD spot",
       "instrumentType": "fx",
-      "price": 0.64292,
-      "changePct": -0.3794,
+      "price": 0.6393,
+      "changePct": -1.5394,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T07:03:43+07:00",
+      "updatedAt": "2026-12-17T07:01:43+07:00",
       "status": "delayed"
     },
     {
       "symbol": "USDCHF",
       "label": "USD/CHF spot",
       "instrumentType": "fx",
-      "price": 0.86794,
-      "changePct": 0.1569,
+      "price": 0.87252,
+      "changePct": 0.8577,
       "unit": "rate",
       "source": "Yahoo Finance",
-      "updatedAt": "2026-12-16T07:03:46+07:00",
+      "updatedAt": "2026-12-17T07:02:20+07:00",
       "status": "delayed"
     }
   ],
   "nq": {
-    "bias": "mildly_bearish",
+    "bias": "mildly_bullish",
     "conviction": "medium",
-    "regime": "Volatile, trending lower",
-    "summary": "NDX cash failed again from a 26,245 high and closed on the low at 25,728 (-0.86%), with NVDA down another 3.6% and the Nasdaq Composite now red for 2026. NQ is flat in Asia near 25,975. Retail sales tonight and hike fears set the tone; rallies stay suspect while NDX holds under 25,948. Thesis: mildly bearish, 4/10, sell failed rallies under 25,948; invalidation: NDX above 26,245. NDX levels: resistance 25,948, 26,245, 26,313; support 25,726, 25,500, 25,000.",
-    "primaryCatalyst": "US Retail Sales at 8:30 PM BKK.",
+    "regime": "Volatile, oversold bounce",
+    "summary": "NDX cash ripped +2.04% to 26,253 as chips led, with SMH +5.5% and MU +7.9% on an $8.5B Apple memory deal. NQ holds 26,600 in Asia. Rising yields and a firm dollar into BoE and ECB hikes tonight test whether this bounce finally gets follow-through. Thesis: mildly bullish, 5/10, buy dips that hold 26,245; chips leading and vol easing; invalidation: NDX below 25,948; risk: hawkish ECB, yield breakout, another failed follow-through. NDX levels: resistance 26,313, 26,359, 26,500; support 26,245, 25,948, 25,786.",
+    "primaryCatalyst": "ECB rate decision 8:15 PM BKK.",
     "primaryRisk": "Elevated.",
-    "overnight": "NQ futures 25,975 (-0.05%), session range 25,947 to 26,138, quiet near session lows; Japan Nov trade deficit ¥1.22T vs ¥602B est, core machine orders 0.5% vs 1.5% est; Brent $83.17 (-1.9%).",
-    "macro": "Persistent inflation and a hiking Fed keep the 10Y near 4.84%, capping tech multiples; BoE and ECB Thursday, BoJ Friday.",
-    "volatility": "VIX 25.40 (+3.2%), VXN 32.04 (+1.0%), VXN holding above 32. Dealer gamma: unavailable.",
+    "overnight": "NQ holding gains in a tight 26,570 to 26,652 range; NZ Q3 GDP 0.3% vs 0.5% est; AUD jobs 7:30 AM BKK.",
+    "macro": "US Nov retail sales flat, in line with 0.0% est; 10Y 4.89% (+1.2%) and DXY 106.59 (+0.8%) rose with stocks, and two expected European hikes keep rate pressure on tech multiples.",
+    "volatility": "VIX -6.4%, VXN -4.8% and back under 32; triple witching Friday. Dealer gamma: unavailable.",
     "sentimentShortTerm": null,
     "sentimentMediumTerm": null,
     "megaCaps": [
       {
         "symbol": "NVDA",
-        "changePct": -3.5593,
-        "context": "Tuesday Dec 15 regular-session close vs prior close.",
+        "changePct": 3.4055,
+        "context": "Wednesday Dec 16 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-16T04:00:00+07:00"
+        "updatedAt": "2026-12-17T04:00:00+07:00"
       },
       {
         "symbol": "AAPL",
-        "changePct": -1.5,
-        "context": "Tuesday Dec 15 regular-session close vs prior close.",
+        "changePct": -0.3387,
+        "context": "Wednesday Dec 16 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-16T04:00:01+07:00"
+        "updatedAt": "2026-12-17T04:00:01+07:00"
       },
       {
         "symbol": "GOOGL",
-        "changePct": -1.5079,
-        "context": "Tuesday Dec 15 regular-session close vs prior close.",
+        "changePct": 1.3063,
+        "context": "Wednesday Dec 16 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-16T04:00:01+07:00"
+        "updatedAt": "2026-12-17T04:00:01+07:00"
       },
       {
         "symbol": "MSFT",
-        "changePct": -1.3802,
-        "context": "Tuesday Dec 15 regular-session close vs prior close.",
+        "changePct": 0.0024,
+        "context": "Wednesday Dec 16 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-16T04:00:01+07:00"
+        "updatedAt": "2026-12-17T04:00:00+07:00"
       },
       {
         "symbol": "AMZN",
-        "changePct": -0.9515,
-        "context": "Tuesday Dec 15 regular-session close vs prior close.",
+        "changePct": -0.2312,
+        "context": "Wednesday Dec 16 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-16T04:00:01+07:00"
+        "updatedAt": "2026-12-17T04:00:00+07:00"
       },
       {
         "symbol": "META",
-        "changePct": -0.2154,
-        "context": "Tuesday Dec 15 regular-session close vs prior close.",
+        "changePct": 3.0697,
+        "context": "Wednesday Dec 16 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-16T04:00:01+07:00"
+        "updatedAt": "2026-12-17T04:00:01+07:00"
       },
       {
         "symbol": "AVGO",
-        "changePct": 0.5257,
-        "context": "Tuesday Dec 15 regular-session close vs prior close.",
+        "changePct": 3.0661,
+        "context": "Wednesday Dec 16 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-16T04:00:01+07:00"
+        "updatedAt": "2026-12-17T04:00:01+07:00"
       },
       {
         "symbol": "TSLA",
-        "changePct": 0.9957,
-        "context": "Tuesday Dec 15 regular-session close vs prior close.",
+        "changePct": -0.7155,
+        "context": "Wednesday Dec 16 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-16T04:00:00+07:00"
+        "updatedAt": "2026-12-17T04:00:01+07:00"
       }
     ],
     "semiconductors": [
       {
         "symbol": "SMH",
-        "changePct": -1.2775,
-        "context": "Chip ETF. Tuesday Dec 15 regular-session close vs prior close.",
+        "changePct": 5.5447,
+        "context": "Chip ETF. Wednesday Dec 16 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-16T04:00:00+07:00"
+        "updatedAt": "2026-12-17T04:00:00+07:00"
       },
       {
         "symbol": "MU",
-        "changePct": 0.4881,
-        "context": "Holds up into earnings this week. Tuesday Dec 15 regular-session close vs prior close.",
+        "changePct": 7.8748,
+        "context": "Apple $8.5B memory deal. Wednesday Dec 16 regular-session close vs prior close.",
         "source": "Yahoo Finance",
-        "updatedAt": "2026-12-16T04:00:01+07:00"
-      }
-    ],
-    "premarket": [
+        "updatedAt": "2026-12-17T04:00:01+07:00"
+      },
       {
         "symbol": "ORCL",
-        "changePct": null,
-        "context": "Up 9.9% to 108.32 on earnings; filing shows a $15.7B supplier credit line, reported as Nvidia vendor financing.",
-        "source": "Mango Atlas NQ Briefing",
-        "updatedAt": null
+        "changePct": 3.7851,
+        "context": "Wednesday Dec 16 regular-session close vs prior close.",
+        "source": "Yahoo Finance",
+        "updatedAt": "2026-12-17T04:03:49+07:00"
       }
-    ]
+    ],
+    "premarket": []
   },
   "fx": {
-    "macroPulse": "USD softer into Asia, DXY 105.81 (-0.11%), with the 10Y yield down to 4.84%. Gold bid at 3718.60 (+0.79%); AUD the weak spot, EUR and CHF mixed against the dollar.",
+    "macroPulse": "Dollar bid into Asia, DXY 106.59 (+0.82%), with the 10Y yield up to 4.90% (+1.16%). Gold lower at 3680 (-1.55%); AUD the weak spot ahead of 7:30 AM jobs, EUR down ahead of tonight's ECB decision.",
     "instruments": [
       {
         "symbol": "DXY",
-        "bias": "mildly_bearish",
-        "driver": "Lower yields and a small dip from 105.92 prior close; below 106.",
-        "posture": "Watch only, wait for US retail sales.",
+        "bias": "bullish",
+        "driver": "DXY at 106.59, up 0.82% from 105.72, as the 10Y yield rose to 4.90%.",
+        "posture": "Watch only into the BoE and ECB decisions tonight.",
         "support": [],
         "resistance": [],
         "comments": null
       },
       {
         "symbol": "XAUUSD",
-        "bias": "mildly_bullish",
-        "driver": "Gold at 3718.60, up 0.79% as yields slip.",
-        "posture": "Watch only, buy dips only if 3714 holds.",
+        "bias": "bearish",
+        "driver": "Gold at 3680, down 1.55% from 3738.10, as yields and the dollar rise.",
+        "posture": "Watch only, rallies face the higher yield backdrop.",
         "support": [],
         "resistance": [],
         "comments": null
       },
       {
         "symbol": "EURUSD",
-        "bias": "neutral",
-        "driver": "1.0763, up 0.19% on the softer dollar ahead of flash PMIs.",
-        "posture": "Watch only, PMIs at 3:15 PM set the tone.",
+        "bias": "bearish",
+        "driver": "1.0675, down 0.81%, with the dollar bid ahead of the ECB decision at 8:15 PM BKK.",
+        "posture": "Watch only until the ECB statement and press conference.",
         "support": [],
         "resistance": [],
-        "comments": "Brief labels EURUSD neutral, mild upside."
+        "comments": null
       },
       {
         "symbol": "USDJPY",
-        "bias": "neutral",
-        "driver": "Flat at 161.75 with yields lower.",
-        "posture": "Watch only, chop.",
+        "bias": "mildly_bullish",
+        "driver": "162.10, up 0.33%, tracking the stronger dollar and higher US yields.",
+        "posture": "Watch only unless 162.25, today's high, breaks.",
         "support": [],
         "resistance": [],
         "comments": null
       },
       {
         "symbol": "AUDUSD",
-        "bias": "mildly_bearish",
-        "driver": "0.6429, down 0.38% despite the softer dollar.",
-        "posture": "Watch only, 0.6426 low is the level.",
+        "bias": "bearish",
+        "driver": "0.6393, down 1.54%, into the 7:30 AM employment report.",
+        "posture": "Watch only until the jobs print.",
         "support": [],
         "resistance": [],
         "comments": null
       },
       {
         "symbol": "USDCHF",
-        "bias": "neutral",
-        "driver": "0.8679, up 0.16%, held in a narrow range.",
+        "bias": "bullish",
+        "driver": "0.8725, up 0.86%, in line with broad dollar strength.",
         "posture": "Watch only, chop.",
         "support": [],
         "resistance": [],
@@ -306,156 +305,6 @@
     ]
   },
   "events": [
-    {
-      "id": "2026-12-16-0220-cad-boc-gov-macklem-speaks",
-      "datetime": "2026-12-16T02:20:00+07:00",
-      "date": "2026-12-16",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "CAD",
-      "country": "Canada",
-      "impact": "medium",
-      "title": "BOC Gov Macklem Speaks",
-      "forecast": null,
-      "previous": null,
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-16-1400-gbp-cpi-y-y",
-      "datetime": "2026-12-16T14:00:00+07:00",
-      "date": "2026-12-16",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "GBP",
-      "country": "United Kingdom",
-      "impact": "high",
-      "title": "CPI y/y",
-      "forecast": "3.7%",
-      "previous": "3.6%",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-16-1515-eur-french-flash-manufacturing-pmi",
-      "datetime": "2026-12-16T15:15:00+07:00",
-      "date": "2026-12-16",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "EUR",
-      "country": "Euro Area",
-      "impact": "medium",
-      "title": "French Flash Manufacturing PMI",
-      "forecast": "47.9",
-      "previous": "47.9",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-16-1515-eur-french-flash-services-pmi",
-      "datetime": "2026-12-16T15:15:00+07:00",
-      "date": "2026-12-16",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "EUR",
-      "country": "Euro Area",
-      "impact": "medium",
-      "title": "French Flash Services PMI",
-      "forecast": "48.1",
-      "previous": "46.6",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-16-1530-eur-german-flash-manufacturing-pmi",
-      "datetime": "2026-12-16T15:30:00+07:00",
-      "date": "2026-12-16",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "EUR",
-      "country": "Euro Area",
-      "impact": "medium",
-      "title": "German Flash Manufacturing PMI",
-      "forecast": "54.8",
-      "previous": "55.0",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-16-1530-eur-german-flash-services-pmi",
-      "datetime": "2026-12-16T15:30:00+07:00",
-      "date": "2026-12-16",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "EUR",
-      "country": "Euro Area",
-      "impact": "medium",
-      "title": "German Flash Services PMI",
-      "forecast": "54.6",
-      "previous": "54.0",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-16-1630-gbp-flash-manufacturing-pmi",
-      "datetime": "2026-12-16T16:30:00+07:00",
-      "date": "2026-12-16",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "GBP",
-      "country": "United Kingdom",
-      "impact": "medium",
-      "title": "Flash Manufacturing PMI",
-      "forecast": "52.9",
-      "previous": "52.7",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-16-1630-gbp-flash-services-pmi",
-      "datetime": "2026-12-16T16:30:00+07:00",
-      "date": "2026-12-16",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "GBP",
-      "country": "United Kingdom",
-      "impact": "medium",
-      "title": "Flash Services PMI",
-      "forecast": "53.0",
-      "previous": "52.0",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-16-2030-usd-core-retail-sales-m-m",
-      "datetime": "2026-12-16T20:30:00+07:00",
-      "date": "2026-12-16",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "high",
-      "title": "Core Retail Sales m/m",
-      "forecast": "-0.1%",
-      "previous": "0.6%",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
-    {
-      "id": "2026-12-16-2030-usd-retail-sales-m-m",
-      "datetime": "2026-12-16T20:30:00+07:00",
-      "date": "2026-12-16",
-      "timeLabel": null,
-      "timezone": "Asia/Bangkok",
-      "currency": "USD",
-      "country": "United States",
-      "impact": "high",
-      "title": "Retail Sales m/m",
-      "forecast": "0.0%",
-      "previous": "0.2%",
-      "actual": null,
-      "source": "https://www.forexfactory.com/calendar"
-    },
     {
       "id": "2026-12-17-0445-nzd-gdp-q-q",
       "datetime": "2026-12-17T04:45:00+07:00",
@@ -481,7 +330,7 @@
       "country": "Australia",
       "impact": "high",
       "title": "Employment Change",
-      "forecast": "23.0K",
+      "forecast": "21.5K",
       "previous": "-43.5K",
       "actual": null,
       "source": "https://www.forexfactory.com/calendar"
@@ -731,9 +580,9 @@
     {
       "id": "bbg-stock-market-today-dow-s-p-live-updates",
       "source": "Bloomberg",
-      "headline": "US stock futures are higher on some good news from Oracle",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
-      "summary": "Europe and Asia still closed lower, and Bitcoin fell below $44,000.",
+      "headline": "Tech stocks drove US equity futures higher in the latest attempt to mount a recovery",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
+      "summary": "Early gains gave way to losses in the past two sessions.",
       "publishedAt": null,
       "tags": [
         "Stocks"
@@ -741,11 +590,11 @@
       "symbols": []
     },
     {
-      "id": "bbg-oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
+      "id": "bbg-nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
       "source": "Bloomberg",
-      "headline": "Oracle reported quarterly cloud sales that more than doubled",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand",
-      "summary": "The shares are up 3.6% in premarket trading on AI demand.",
+      "headline": "Nvidia is down 50% from its all-time high",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+      "summary": "The drop comes amid intense scrutiny of CEO Jensen Huang.",
       "publishedAt": null,
       "tags": [
         "Technology",
@@ -754,23 +603,11 @@
       "symbols": []
     },
     {
-      "id": "bbg-astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
+      "id": "bbg-china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner",
       "source": "Bloomberg",
-      "headline": "AstraZeneca agreed to buy US biotech Rhythm Pharmaceuticals",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
-      "summary": "The deal is worth as much as $11.2 billion and adds experimental rare disease drugs.",
-      "publishedAt": null,
-      "tags": [
-        "Deals"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao",
-      "source": "Bloomberg",
-      "headline": "An Alibaba executive’s firm was a big customer of an alleged Nvidia smuggler",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao",
-      "summary": "The Shanghai firm bought computing from companies affiliated with Megaspeed founder Alice Huang.",
+      "headline": "Donald Trump and Xi Jinping agreed to cooperate on semiconductors",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner",
+      "summary": "Chinese state media reported the agreement, while Congress is pushing for new export controls.",
       "publishedAt": null,
       "tags": [
         "Technology",
@@ -779,76 +616,79 @@
       "symbols": []
     },
     {
-      "id": "bbg-why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure",
+      "id": "bbg-eurozone-business-activity-slows-as-top-economies-disappoint",
       "source": "Bloomberg",
-      "headline": "Wall Street’s stock shortage has turned into a glut",
-      "url": "https://www.bloomberg.com/news/features/2026-12-14/why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure",
-      "summary": "Over 40% of the new equity supply comes from about six tech giants, and issuance is outpacing buybacks.",
+      "headline": "Business activity in the euro area unexpectedly eased",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/eurozone-business-activity-slows-as-top-economies-disappoint",
+      "summary": "Germany's recovery lost a little steam and France's slump worsened.",
       "publishedAt": null,
       "tags": [
-        "Equities",
+        "Europe",
+        "Economy"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
+      "source": "Bloomberg",
+      "headline": "Guggenheim Partners and insurance companies controlled by Mark Walter are no longer the subject of an investigation by US prosecutors",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
+      "summary": "Prosecutors had been probing their failure to disclose inter-company loans.",
+      "publishedAt": null,
+      "tags": [
+        "Finance",
+        "Legal"
+      ],
+      "symbols": []
+    },
+    {
+      "id": "bbg-global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+      "source": "Bloomberg",
+      "headline": "Global stocks are on the cusp of erasing all their gains for 2026",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
+      "summary": "The MSCI All-Country World Index is up just 0.5% in dollar terms for 2026 after rising as much as 14% to an August peak, and the S&P 500's annual gain is down to 0.7%.",
+      "publishedAt": null,
+      "tags": [
+        "Stocks",
         "AI"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
+      "id": "bbg-bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
       "source": "Bloomberg",
-      "headline": "Cloudflare rallies 5.9% after signing a seven-year deal",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab",
-      "summary": "The computing deal with a US AI company is worth more than $8.6 billion.",
+      "headline": "For the first time in about two years, bond investors' favorite recession indicator is close to flashing a warning sign",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
+      "summary": "The gap between US two- and 10-year yields shrank to about 10 basis points, though many experts say the flattening mainly reflects the Fed's inflation fight.",
       "publishedAt": null,
       "tags": [
-        "Technology"
+        "Bonds",
+        "Economy"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
+      "id": "bbg-ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
       "source": "Bloomberg",
-      "headline": "Australia’s central bank sold about 36 tons of gold",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
-      "summary": "It is the first sale in almost 30 years, begun in late September at an average price of $4,140.",
+      "headline": "Wall Street enjoyed another year of blockbuster M&A in 2026 tied to the rapid and still largely unchecked rise of AI",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
+      "summary": "Companies have announced about $4.9 trillion of transactions, the second-highest tally ever.",
       "publishedAt": null,
       "tags": [
-        "Gold"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-texas-buys-500-million-of-gold-bars-with-rainy-day-fund",
-      "source": "Bloomberg",
-      "headline": "Texas buys $500 million of gold bars with its rainy day fund",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund",
-      "summary": "Comptroller Don Huffines cited distrust of US fiat currency.",
-      "publishedAt": null,
-      "tags": [
-        "Gold"
-      ],
-      "symbols": []
-    },
-    {
-      "id": "bbg-leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand",
-      "source": "Bloomberg",
-      "headline": "Leaders sound alarm on AI at G20",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand",
-      "summary": "Mark Carney said attacks have gone up ten-fold.",
-      "publishedAt": null,
-      "tags": [
+        "Deals",
         "AI"
       ],
       "symbols": []
     },
     {
-      "id": "bbg-investors-flood-chinese-state-science-city-guangzhou-investment-group-debt-fears",
+      "id": "bbg-bitcoin-s-50-rout-in-2026-deals-blow-to-its-hedging-credentials",
       "source": "Bloomberg",
-      "headline": "Investors flood Chinese state science city Guangzhou investment group debt fears",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/investors-flood-chinese-state-science-city-guangzhou-investment-group-debt-fears",
-      "summary": "About 1,000 people joined a call on rumors the developer is struggling to meet debt payments.",
+      "headline": "50%: The decline in Bitcoin this year",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/bitcoin-s-50-rout-in-2026-deals-blow-to-its-hedging-credentials",
+      "summary": "The drop has dealt a blow to the cryptocurrency's billing as a hedge against uncertainty.",
       "publishedAt": null,
       "tags": [
-        "China",
-        "Credit"
+        "Crypto"
       ],
       "symbols": []
     }
